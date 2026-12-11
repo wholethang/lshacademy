@@ -1,0 +1,2324 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Side Hustle Academy | Pallet Liquidation & Reselling Portal</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Cinzel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Cinzel', 'serif'],
+                    },
+                    colors: {
+                        lsh: {
+                            black: '#070709',
+                            card: '#111217',
+                            elevated: '#181A22',
+                            gold: '#F4C44E',
+                            goldDark: '#B8841E',
+                            crimson: '#D11A1A',
+                            crimsonDark: '#8F0E0E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #070709;
+            color: #F3F4F6;
+            overflow-x: hidden;
+        }
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #FFF3B8 0%, #F4C44E 45%, #B8841E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-btn-gradient {
+            background: linear-gradient(135deg, #F8D46B 0%, #D99B26 100%);
+            color: #070709;
+        }
+        .gold-btn-gradient:hover {
+            background: linear-gradient(135deg, #FFE184 0%, #E5A932 100%);
+        }
+        .crimson-btn-gradient {
+            background: linear-gradient(135deg, #E11D1D 0%, #990D0D 100%);
+            color: #FFFFFF;
+        }
+        .crimson-btn-gradient:hover {
+            background: linear-gradient(135deg, #F02828 0%, #B31212 100%);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0B0C10;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #2C303D;
+            border-radius: 9999px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #F4C44E;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased selection:bg-lsh-gold selection:text-black">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-lsh-black/95 backdrop-blur-md border-b border-lsh-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+            <!-- Brand Crest & Title -->
+            <button onclick="navigateHome()" class="flex items-center gap-3 text-left group focus:outline-none">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                    <!-- Custom Vector Crest matching LSH Royal Crown & Crimson Brand Logo -->
+                    <svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-[0_0_12px_rgba(244,196,78,0.35)]" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFF2B2"/>
+                                <stop offset="45%" stop-color="#F4C44E"/>
+                                <stop offset="100%" stop-color="#9E6B14"/>
+                            </linearGradient>
+                            <linearGradient id="crownGold" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#FFE885"/>
+                                <stop offset="55%" stop-color="#E5A92A"/>
+                                <stop offset="100%" stop-color="#8C580C"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="100" cy="100" r="95" fill="#070709" stroke="#D11A1A" stroke-width="4.5"/>
+                        <circle cx="100" cy="100" r="88" fill="none" stroke="url(#goldRing)" stroke-width="3"/>
+                        <!-- Royal 5-Point Crown -->
+                        <path d="M62 66 L54 40 L76 54 L100 31 L124 54 L146 40 L138 66 Z" fill="url(#crownGold)" stroke="#FFF2B2" stroke-width="1"/>
+                        <rect x="62" y="66" width="76" height="6" rx="2" fill="url(#crownGold)"/>
+                        <circle cx="54" cy="38" r="3.5" fill="#FFE885"/>
+                        <circle cx="76" cy="52" r="3" fill="#FFE885"/>
+                        <circle cx="100" cy="29" r="4.5" fill="#FFF7CC"/>
+                        <circle cx="124" cy="52" r="3" fill="#FFE885"/>
+                        <circle cx="146" cy="38" r="3.5" fill="#FFE885"/>
+                        <!-- LSH Bold Letters -->
+                        <text x="53" y="122" text-anchor="middle" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="48" letter-spacing="1">L</text>
+                        <text x="100" y="122" text-anchor="middle" fill="#D11A1A" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="50" letter-spacing="1">S</text>
+                        <text x="147" y="122" text-anchor="middle" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="48" letter-spacing="1">H</text>
+                        <!-- Divider Line -->
+                        <line x1="34" y1="131" x2="166" y2="131" stroke="url(#goldRing)" stroke-width="1.8"/>
+                        <!-- Subtitle -->
+                        <text x="100" y="147" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="11.5" letter-spacing="1.6">
+                            <tspan fill="#FFFFFF">LEGAL </tspan>
+                            <tspan fill="#D11A1A">SIDE </tspan>
+                            <tspan fill="#FFFFFF">HUSTLE</tspan>
+                        </text>
+                        <!-- 5 Gold Stars -->
+                        <g fill="url(#goldRing)">
+                            <polygon points="62,158 63.8,163 69,163 64.8,166 66.4,171 62,168 57.6,171 59.2,166 55,163 60.2,163"/>
+                            <polygon points="80,157 82,162.5 87.8,162.5 83,165.8 84.8,171.2 80,168 75.2,171.2 77,165.8 72.2,162.5 78,162.5"/>
+                            <polygon points="100,155 102.5,161.5 109.5,161.5 103.8,165.5 106,172 100,168 94,172 96.2,165.5 90.5,161.5 97.5,161.5"/>
+                            <polygon points="120,157 122,162.5 127.8,162.5 123,165.8 124.8,171.2 120,168 115.2,171.2 117,165.8 112.2,162.5 118,162.5"/>
+                            <polygon points="138,158 139.8,163 145,163 140.8,166 142.4,171 138,168 133.6,171 135.2,166 131,163 136.2,163"/>
+                        </g>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="font-display font-bold text-base sm:text-xl tracking-wider text-white">LEGAL <span class="text-lsh-crimson">SIDE</span> HUSTLE</span>
+                    </div>
+                    <p class="text-[11px] sm:text-xs font-semibold tracking-[0.22em] text-lsh-gold uppercase">Academy &amp; Liquidation Vault</p>
+                </div>
+            </button>
+
+            <!-- Navigation Actions (Public vs Authenticated) -->
+            <div id="nav-public-actions" class="flex items-center gap-2 sm:gap-3">
+                <span id="cloud-status-pill" class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>Firebase Synced</span>
+                </span>
+                <button onclick="openAuthModal('login')" class="px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-gray-200 hover:text-lsh-gold border border-gray-800 hover:border-lsh-gold/40 transition">
+                    Member Login
+                </button>
+                <a href="#pricing-section" class="gold-btn-gradient px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm font-extrabold shadow-lg shadow-lsh-gold/20 transition transform hover:-translate-y-0.5">
+                    Choose Access Tier
+                </a>
+            </div>
+
+            <div id="nav-member-actions" class="hidden flex items-center gap-3">
+                <div class="hidden sm:flex flex-col items-end">
+                    <span id="member-display-name" class="text-sm font-bold text-white">Member</span>
+                    <span id="member-tier-badge" class="text-[11px] font-semibold text-lsh-gold uppercase tracking-wider">VIP Access</span>
+                </div>
+                <button onclick="logoutUser()" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-lsh-elevated hover:bg-lsh-crimson/20 text-gray-300 hover:text-lsh-crimson border border-gray-800 transition">
+                    <i class="fa-solid fa-right-from-bracket mr-1"></i> Sign Out
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- VIEW 1: PUBLIC LANDING PAGE & 4-TIER STRIPE FUNNEL                    -->
+    <!-- ===================================================================== -->
+    <main id="landing-view" class="flex-1">
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden py-14 sm:py-20 px-4 sm:px-6 lg:px-8 border-b border-gray-900">
+            <div class="absolute inset-0 pointer-events-none">
+                <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[680px] h-[340px] bg-lsh-crimson/15 blur-[130px] rounded-full"></div>
+                <div class="absolute top-28 right-1/4 w-[420px] h-[260px] bg-lsh-gold/10 blur-[120px] rounded-full"></div>
+            </div>
+
+            <div class="relative max-w-6xl mx-auto text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-lsh-elevated border border-lsh-gold/30 text-lsh-gold text-xs font-bold uppercase tracking-widest mb-6">
+                    <i class="fa-solid fa-crown"></i>
+                    <span>Official Pallet Liquidation &amp; Reselling Academy</span>
+                </div>
+
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight mb-6">
+                    Turn Retail Liquidation Pallets Into a
+                    <span class="gold-text-gradient block sm:inline">Legal, Profitable Business</span>
+                </h1>
+
+                <p class="max-w-3xl mx-auto text-base sm:text-lg text-gray-300 leading-relaxed mb-10">
+                    Stop buying picked-over pallets from middlemen. Choose the exact level of access you need—from our 125-warehouse 41-State Vendor Directory to our Private Reseller Community, 1-on-1 Consultation, or full <strong class="text-white">Gateway Hustle From Home</strong> training system.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#pricing-section" class="w-full sm:w-auto gold-btn-gradient px-8 py-4 rounded-2xl text-base font-extrabold shadow-xl shadow-lsh-gold/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                        <span>View Packages &amp; Enroll via Stripe</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <button onclick="openAuthModal('login')" class="w-full sm:w-auto px-8 py-4 rounded-2xl text-base font-bold bg-lsh-card hover:bg-lsh-elevated text-white border border-gray-800 hover:border-lsh-gold/40 transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-lock-open text-lsh-gold"></i>
+                        <span>Already Paid? Create Account / Login</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4-Tier Stripe Pricing Grid -->
+        <section id="pricing-section" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-lsh-gold">Stripe Checkout &amp; Instant Portal Unlock</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">Select Your Access Level</h2>
+                <p class="text-sm text-gray-400 mt-2 max-w-2xl mx-auto">
+                    Each package unlocks its exact set of vendor portals, community access, consultation calendar, or video courses immediately after Stripe payment.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
+                <!-- TIER 01: $20 STARTER DIRECTORY -->
+                <div class="bg-lsh-card border border-gray-800 hover:border-lsh-gold/40 rounded-3xl p-6 flex flex-col justify-between transition">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-gray-800 text-gray-300 text-[10px] font-extrabold tracking-widest uppercase mb-4">
+                            01 • Starter Directory
+                        </span>
+                        <h3 class="text-xl font-extrabold text-white leading-snug">41-State Liquidation Vendor List</h3>
+                        <div class="mt-4 flex items-baseline gap-1.5">
+                            <span class="text-4xl font-black text-white">$20</span>
+                            <span class="text-xs text-gray-400 font-medium">one-time</span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-3 leading-relaxed">
+                            Stop overpaying middlemen. Get direct access to 125 physical liquidation locations across 41 states inside our interactive Google Sheet Apps Script portal.
+                        </p>
+                        <ul class="mt-5 space-y-2.5 text-xs text-gray-200 border-t border-gray-800/80 pt-5">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>125 verified warehouse locations</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Google Sheet Dashboard Portal</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Organized by state for road trips</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-7">
+                        <button onclick="openStripeCheckout('vendor_list')" class="w-full py-3.5 px-4 rounded-2xl bg-white hover:bg-gray-200 text-black font-extrabold text-xs sm:text-sm transition shadow-md">
+                            Get Vendor List — $20
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TIER 02: $197 RESELLER COMMUNITY + VENDOR LIST -->
+                <div class="bg-lsh-card border border-gray-800 hover:border-lsh-gold/40 rounded-3xl p-6 flex flex-col justify-between transition">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-lsh-crimson/20 text-lsh-crimson border border-lsh-crimson/30 text-[10px] font-extrabold tracking-widest uppercase mb-4">
+                            02 • Network &amp; Sourcing
+                        </span>
+                        <h3 class="text-xl font-extrabold text-white leading-snug">Reseller Community + Vendor List</h3>
+                        <div class="mt-4 flex items-baseline gap-1.5">
+                            <span class="text-4xl font-black text-white">$197</span>
+                            <span class="text-xs text-gray-400 font-medium">one-time • no monthly fee</span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-3 leading-relaxed">
+                            Pair the 41-State Vendor Directory with our Liquidation Merchandiser Directory and lifetime access to our Private Facebook Community.
+                        </p>
+                        <ul class="mt-5 space-y-2.5 text-xs text-gray-200 border-t border-gray-800/80 pt-5">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>41-State Pallet Vendor Directory</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Liquidation Merchandiser Directory</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Lifetime Private Facebook Community</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Real-time pallet feedback &amp; Q&amp;A</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-7">
+                        <button onclick="openStripeCheckout('community')" class="w-full py-3.5 px-4 rounded-2xl bg-lsh-elevated hover:bg-lsh-gold hover:text-black text-white border border-lsh-gold/40 font-extrabold text-xs sm:text-sm transition">
+                            Join Community — $197
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TIER 03: $497 FULL COURSE BUNDLE (HIGHLIGHTED) -->
+                <div class="relative bg-gradient-to-b from-[#1A1710] to-lsh-card border-2 border-lsh-gold rounded-3xl p-6 flex flex-col justify-between shadow-2xl shadow-lsh-gold/15">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap px-4 py-1 rounded-full gold-btn-gradient text-[10px] font-black uppercase tracking-widest shadow-md">
+                        ★ Most Complete Blueprint
+                    </div>
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-lsh-gold/15 text-lsh-gold border border-lsh-gold/30 text-[10px] font-extrabold tracking-widest uppercase mb-4 mt-1">
+                            03 • Full Course Bundle
+                        </span>
+                        <h3 class="text-xl font-extrabold text-white leading-snug">Reselling From Home Course &amp; Community</h3>
+                        <div class="mt-4 flex items-baseline gap-1.5">
+                            <span class="text-4xl font-black text-lsh-gold">$497</span>
+                            <span class="text-xs text-gray-400 font-medium">one-time</span>
+                        </div>
+                        <p class="text-xs text-gray-300 mt-3 leading-relaxed">
+                            Our complete step-by-step training vault showing how to source, manifest-check, price, and flip liquidation inventory right from your garage or spare room.
+                        </p>
+                        <ul class="mt-5 space-y-2.5 text-xs text-gray-100 border-t border-lsh-gold/25 pt-5">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>3 Core Videos + 16-Lesson <em>Gateway Hustle</em> Course</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>28-Page <em>Gateway Hustle</em> Workbook (PDF)</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Both Vendor Lists + Private Facebook Community</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Pallet Profit Calculator &amp; LLC/Tax Blueprint</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-7">
+                        <button onclick="openStripeCheckout('full_course')" class="w-full py-3.5 px-4 rounded-2xl crimson-btn-gradient font-extrabold text-xs sm:text-sm shadow-lg shadow-lsh-crimson/30 transition transform hover:-translate-y-0.5">
+                            Enroll in Course — $497
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TIER 04: $397 60-MIN 1 ON 1 CONSULTATION + VENDOR LISTS -->
+                <div class="bg-lsh-card border border-gray-800 hover:border-lsh-gold/40 rounded-3xl p-6 flex flex-col justify-between transition">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-gray-800 text-gray-300 text-[10px] font-extrabold tracking-widest uppercase mb-4">
+                            04 • 1 on 1 Consultation
+                        </span>
+                        <h3 class="text-xl font-extrabold text-white leading-snug">60-Min 1 on 1 Consultation + Vendor Lists</h3>
+                        <div class="mt-4 flex items-baseline gap-1.5">
+                            <span class="text-4xl font-black text-white">$397</span>
+                            <span class="text-xs text-gray-400 font-medium">one-time</span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-3 leading-relaxed">
+                            Get personalized eyes on your budget, local market, or storefront plan—plus both vendor directories, the Facebook Community, and our Google Calendar booking link.
+                        </p>
+                        <ul class="mt-5 space-y-2.5 text-xs text-gray-200 border-t border-gray-800/80 pt-5">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Private Google Calendar 60-Min Call Link</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>41-State + Merchandiser Vendor Lists</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Lifetime Private Facebook Community</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                                <span>Direct social media support &amp; follow</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-7">
+                        <button onclick="openStripeCheckout('consultation')" class="w-full py-3.5 px-4 rounded-2xl bg-lsh-elevated hover:bg-lsh-gold hover:text-black text-white border border-lsh-gold/40 font-extrabold text-xs sm:text-sm transition">
+                            Book 1 on 1 Consultation — $397
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- VIEW 2: AUTHENTICATED MEMBER ACADEMY & ADMIN PORTAL                   -->
+    <!-- ===================================================================== -->
+    <main id="portal-view" class="hidden flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Welcome & Access Banner -->
+        <div class="bg-gradient-to-r from-lsh-card via-[#191610] to-lsh-card border border-lsh-gold/30 rounded-3xl p-6 sm:p-8 mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div>
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                    <span class="px-3 py-1 rounded-full bg-lsh-gold/15 border border-lsh-gold/40 text-lsh-gold text-xs font-extrabold uppercase tracking-wider">
+                        <i class="fa-solid fa-shield-halved mr-1"></i> Verified Stripe Member
+                    </span>
+                    <span id="portal-plan-pill" class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold">
+                        Full Course Bundle ($497)
+                    </span>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-black text-white">
+                    Welcome back, <span id="portal-welcome-name" class="text-lsh-gold">Reseller</span>!
+                </h1>
+                <p id="portal-access-summary" class="text-sm text-gray-300 mt-1">
+                    Your account is unlocked based on your purchased Stripe tier.
+                </p>
+            </div>
+
+            <!-- Course Progress Bar (Shown for $497 or Admin) -->
+            <div id="portal-progress-box" class="bg-lsh-black/80 border border-gray-800 rounded-2xl p-4 sm:min-w-[260px]">
+                <div class="flex items-center justify-between text-xs font-bold mb-2">
+                    <span class="text-gray-400">Course Completion</span>
+                    <span class="text-lsh-gold"><span id="progress-percent">0</span>%</span>
+                </div>
+                <div class="w-full h-2.5 bg-gray-800 rounded-full overflow-hidden">
+                    <div id="progress-bar-fill" class="h-full gold-btn-gradient transition-all duration-500" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Portal Navigation Tabs -->
+        <div class="flex flex-wrap items-center gap-2 border-b border-gray-800 pb-4 mb-8">
+            <button onclick="switchPortalTab('deliverables')" id="tab-btn-deliverables"
+                class="portal-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition bg-lsh-gold text-black">
+                <i class="fa-solid fa-vault"></i>
+                <span>My Unlocked Deliverables</span>
+            </button>
+            <button onclick="switchPortalTab('courses')" id="tab-btn-courses"
+                class="portal-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition bg-lsh-card text-gray-300 hover:text-white border border-gray-800">
+                <i class="fa-solid fa-circle-play"></i>
+                <span>Training Videos ($497)</span>
+            </button>
+            <button onclick="switchPortalTab('tools')" id="tab-btn-tools"
+                class="portal-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition bg-lsh-card text-gray-300 hover:text-white border border-gray-800">
+                <i class="fa-solid fa-calculator"></i>
+                <span>Profit Calculator &amp; LLC Blueprint ($497)</span>
+            </button>
+            <button onclick="switchPortalTab('admin')" id="tab-btn-admin"
+                class="portal-tab-btn hidden px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition bg-lsh-crimson/20 text-lsh-crimson border border-lsh-crimson/40 ml-auto">
+                <i class="fa-solid fa-crown"></i>
+                <span>Admin, Tier Links &amp; Google Sheets</span>
+            </button>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- TAB 1: MY UNLOCKED DELIVERABLES (TIER-GATED CARDS)              -->
+        <!-- =============================================================== -->
+        <section id="portal-tab-deliverables" class="portal-tab-panel space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Deliverable 1: 41-State Pallet Vendor Directory ($20+) -->
+                <div id="card-deliv-vendor1" class="bg-lsh-card border border-gray-800 rounded-3xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[11px] font-extrabold uppercase">
+                                <i class="fa-solid fa-unlock mr-1"></i> Included in $20+
+                            </span>
+                            <i class="fa-solid fa-map-location-dot text-2xl text-lsh-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white">41-State Pallet Vendor Directory</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                            Interactive Google Sheets Apps Script dashboard housing 125 verified physical liquidation warehouses across 41 states.
+                        </p>
+                    </div>
+                    <div class="mt-6">
+                        <button onclick="openExternalDeliverable('vendorSheet1Url')" class="w-full py-3.5 px-4 rounded-2xl gold-btn-gradient font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg">
+                            <span>Open 41-State Vendor Portal</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Deliverable 2: Liquidation Merchandiser Directory ($197+) -->
+                <div id="card-deliv-vendor2" class="bg-lsh-card border border-gray-800 rounded-3xl p-6 flex flex-col justify-between relative overflow-hidden">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span id="badge-deliv-vendor2" class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[11px] font-extrabold uppercase">
+                                <i class="fa-solid fa-unlock mr-1"></i> Included in $197+
+                            </span>
+                            <i class="fa-solid fa-truck-ramp-box text-2xl text-lsh-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white">Liquidation Merchandiser Directory</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                            Bonus wholesale merchandiser and online liquidation supplier directory for sourcing manifested B-stock and truckloads.
+                        </p>
+                    </div>
+                    <div id="action-deliv-vendor2" class="mt-6"></div>
+                </div>
+
+                <!-- Deliverable 3: Private Facebook Community ($197+) -->
+                <div id="card-deliv-facebook" class="bg-lsh-card border border-gray-800 rounded-3xl p-6 flex flex-col justify-between relative overflow-hidden">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span id="badge-deliv-facebook" class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[11px] font-extrabold uppercase">
+                                <i class="fa-solid fa-unlock mr-1"></i> Included in $197+
+                            </span>
+                            <i class="fa-brands fa-facebook text-2xl text-blue-400"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white">Private Reseller Facebook Community</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                            Lifetime access to our private group for daily pallet deal checks, manifest reviews, and networking with active resellers.
+                        </p>
+                    </div>
+                    <div id="action-deliv-facebook" class="mt-6"></div>
+                </div>
+
+                <!-- Deliverable 4: 60-Min 1-on-1 Consultation Calendar ($397) -->
+                <div id="card-deliv-calendar" class="bg-lsh-card border border-gray-800 rounded-3xl p-6 flex flex-col justify-between relative overflow-hidden">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span id="badge-deliv-calendar" class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[11px] font-extrabold uppercase">
+                                <i class="fa-solid fa-unlock mr-1"></i> Included in $397 Consultation
+                            </span>
+                            <i class="fa-solid fa-calendar-check text-2xl text-lsh-gold"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white">60-Min 1-on-1 Strategy Consultation</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                            Schedule your private 60-minute Google Meet consultation to map out your budget, local sourcing routes, and scaling plan.
+                        </p>
+                    </div>
+                    <div id="action-deliv-calendar" class="mt-6"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- TAB 2: TRAINING VIDEOS ($497 FULL COURSE ONLY)                  -->
+        <!-- =============================================================== -->
+        <section id="portal-tab-courses" class="portal-tab-panel hidden">
+            <!-- Lock Overlay if user is NOT $497 or Admin -->
+            <div id="courses-locked-banner" class="hidden bg-lsh-card border border-lsh-gold/30 rounded-3xl p-8 sm:p-12 text-center max-w-2xl mx-auto my-6">
+                <div class="w-16 h-16 rounded-2xl bg-lsh-gold/15 border border-lsh-gold/40 text-lsh-gold flex items-center justify-center mx-auto mb-5">
+                    <i class="fa-solid fa-lock text-2xl"></i>
+                </div>
+                <h2 class="text-2xl font-black text-white">Full Course Vault ($497 Tier)</h2>
+                <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+                    The 3 Core Training Videos, the 16-lesson <strong>Gateway Hustle From Home</strong> video classroom, and the 28-page Workbook PDF are exclusive to the <strong>$497 Reselling From Home Course &amp; Community</strong> bundle.
+                </p>
+                <button onclick="openStripeCheckout('full_course')" class="mt-6 crimson-btn-gradient px-8 py-4 rounded-2xl text-sm font-extrabold shadow-lg transition transform hover:-translate-y-0.5">
+                    Upgrade to Full Course Bundle — $497
+                </button>
+            </div>
+
+            <!-- Unlocked $497 Training Curriculum -->
+            <div id="courses-unlocked-content" class="space-y-10">
+                <!-- Part 1: 3 Core Standalone Training Videos -->
+                <div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                        <div>
+                            <span class="text-xs font-extrabold uppercase tracking-widest text-lsh-gold">Foundation Modules</span>
+                            <h2 class="text-xl sm:text-2xl font-black text-white">Core Liquidation Training Videos</h2>
+                        </div>
+                        <span class="text-xs text-gray-400">Watch these 3 foundational lessons first</span>
+                    </div>
+                    <div id="core-videos-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+                </div>
+
+                <!-- Part 2: The Gateway Hustle From Home (Split-Screen Classroom) -->
+                <div class="bg-gradient-to-b from-[#171510] to-lsh-card border border-lsh-gold/40 rounded-3xl p-5 sm:p-8 shadow-2xl">
+                    <!-- Course Header + Prominent Gold Workbook Download Button -->
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5 pb-6 mb-6 border-b border-lsh-gold/25">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lsh-gold/15 border border-lsh-gold/30 text-lsh-gold text-[11px] font-extrabold uppercase tracking-wider mb-2">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <span>Flagship Step-by-Step Video Course</span>
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl font-black text-white">The Gateway Hustle From Home</h2>
+                            <p class="text-xs sm:text-sm text-gray-300 mt-1">
+                                16 step-by-step video lessons covering startup setup, FR8Auctions pickups, inventory organization, listings, shipping, and scaling.
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 flex-shrink-0">
+                            <button onclick="openGatewayWorkbook()" class="gold-btn-gradient px-6 py-3.5 rounded-2xl text-xs sm:text-sm font-extrabold shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+                                <i class="fa-solid fa-file-pdf text-base"></i>
+                                <span>Download 28-Page Workbook (PDF)</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Split-Screen Classroom Layout: Active Video + Workbook Action Checklist (Left) & Collapsible Module Accordion (Right) -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                        <!-- Left Column (7 cols): Active 16:9 YouTube Player & Workbook Action Checklist -->
+                        <div class="lg:col-span-7 space-y-5">
+                            <div class="bg-[#0B0C10] border border-gray-800 rounded-2xl overflow-hidden shadow-xl">
+                                <div id="gwh-active-video-frame" class="aspect-video bg-black border-b border-gray-800"></div>
+                                <div class="p-5 sm:p-6">
+                                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                        <div class="flex items-center gap-2">
+                                            <span id="gwh-active-module-pill" class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-lsh-gold/15 text-lsh-gold border border-lsh-gold/30">
+                                                Welcome
+                                            </span>
+                                            <span id="gwh-active-duration" class="text-xs font-semibold text-gray-400">
+                                                <i class="fa-regular fa-clock mr-1"></i>2:31
+                                            </span>
+                                        </div>
+                                        <button id="gwh-active-complete-btn" onclick="toggleActiveGatewayLessonComplete()"
+                                            class="px-3.5 py-1.5 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-lsh-elevated text-lsh-gold border-lsh-gold/30">
+                                            <i class="fa-regular fa-circle-check"></i>
+                                            <span>Mark Lesson Complete</span>
+                                        </button>
+                                    </div>
+                                    <h3 id="gwh-active-title" class="text-lg sm:text-xl font-extrabold text-white">1. GWH Reseller Course Intro</h3>
+                                    <p id="gwh-active-desc" class="text-xs sm:text-sm text-gray-300 mt-2 leading-relaxed"></p>
+                                </div>
+                            </div>
+
+                            <!-- Matching Workbook Action Checklist -->
+                            <div class="bg-[#0B0C10] border border-lsh-gold/25 rounded-2xl p-5">
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <h4 class="text-xs font-extrabold uppercase tracking-wider text-lsh-gold flex items-center gap-2">
+                                        <i class="fa-solid fa-list-check"></i>
+                                        <span>Workbook Action Checklist for This Module</span>
+                                    </h4>
+                                    <span id="gwh-checklist-module-tag" class="text-[11px] text-gray-400">Welcome</span>
+                                </div>
+                                <ul id="gwh-active-checklist" class="space-y-2 text-xs text-gray-200"></ul>
+                            </div>
+                        </div>
+
+                        <!-- Right Column (5 cols): Collapsible Module Accordion -->
+                        <div class="lg:col-span-5 bg-[#0B0C10] border border-gray-800 rounded-2xl p-4 sm:p-5">
+                            <div class="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-gray-800">
+                                <div>
+                                    <h4 class="text-sm font-extrabold text-white">Course Curriculum</h4>
+                                    <p class="text-[11px] text-gray-400">Click any module to expand &amp; track progress</p>
+                                </div>
+                                <span id="gwh-curriculum-counter" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                                    0 / 16 Done
+                                </span>
+                            </div>
+                            <div id="gwh-module-accordion" class="space-y-2.5 max-h-[680px] overflow-y-auto pr-1 custom-scrollbar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- TAB 3: PROFIT CALCULATOR & LLC BLUEPRINT ($497 TIER)            -->
+        <!-- =============================================================== -->
+        <section id="portal-tab-tools" class="portal-tab-panel hidden">
+            <div id="tools-locked-banner" class="hidden bg-lsh-card border border-lsh-gold/30 rounded-3xl p-8 sm:p-12 text-center max-w-2xl mx-auto my-6">
+                <div class="w-16 h-16 rounded-2xl bg-lsh-gold/15 border border-lsh-gold/40 text-lsh-gold flex items-center justify-center mx-auto mb-5">
+                    <i class="fa-solid fa-lock text-2xl"></i>
+                </div>
+                <h2 class="text-2xl font-black text-white">Reseller Profit Calculator &amp; LLC Blueprint</h2>
+                <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+                    Unlock our Pallet Landed-Cost ROI Calculator, Resale Certificate scripts, and warehouse outreach templates inside the <strong>$497 Full Course Bundle</strong>.
+                </p>
+                <button onclick="openStripeCheckout('full_course')" class="mt-6 crimson-btn-gradient px-8 py-4 rounded-2xl text-sm font-extrabold shadow-lg">
+                    Upgrade to Full Course Bundle — $497
+                </button>
+            </div>
+
+            <div id="tools-unlocked-content" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Pallet Profit & ROI Calculator -->
+                <div class="bg-lsh-card border border-gray-800 rounded-3xl p-6 sm:p-8">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-11 h-11 rounded-2xl bg-lsh-gold/15 border border-lsh-gold/30 text-lsh-gold flex items-center justify-center">
+                            <i class="fa-solid fa-calculator text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-white">Pallet Landed-Cost &amp; ROI Calculator</h3>
+                            <p class="text-xs text-gray-400">Calculate real net profit before bidding on any manifest</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 mb-1">Pallet Bid Price ($)</label>
+                            <input type="number" id="calc-bid" value="450" oninput="calculatePalletROI()"
+                                class="w-full bg-black border border-gray-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 mb-1">Buyer Premium (%)</label>
+                            <input type="number" id="calc-premium" value="15" oninput="calculatePalletROI()"
+                                class="w-full bg-black border border-gray-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 mb-1">Freight / Gas / Truck ($)</label>
+                            <input type="number" id="calc-freight" value="85" oninput="calculatePalletROI()"
+                                class="w-full bg-black border border-gray-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 mb-1">Total Retail MSRP ($)</label>
+                            <input type="number" id="calc-msrp" value="2800" oninput="calculatePalletROI()"
+                                class="w-full bg-black border border-gray-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-gray-300 mb-1">Expected Resale Recovery (% of MSRP)</label>
+                            <input type="number" id="calc-recovery" value="45" oninput="calculatePalletROI()"
+                                class="w-full bg-black border border-gray-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                        </div>
+                    </div>
+
+                    <div class="mt-6 bg-black/80 border border-lsh-gold/30 rounded-2xl p-5 grid grid-cols-3 gap-3 text-center">
+                        <div>
+                            <div class="text-[11px] text-gray-400 uppercase font-bold">Landed Cost</div>
+                            <div id="res-landed-cost" class="text-lg sm:text-xl font-black text-white mt-1">$602.50</div>
+                        </div>
+                        <div>
+                            <div class="text-[11px] text-gray-400 uppercase font-bold">Est. Net Profit</div>
+                            <div id="res-net-profit" class="text-lg sm:text-xl font-black text-emerald-400 mt-1">$657.50</div>
+                        </div>
+                        <div>
+                            <div class="text-[11px] text-gray-400 uppercase font-bold">Net ROI</div>
+                            <div id="res-roi-pct" class="text-lg sm:text-xl font-black text-lsh-gold mt-1">109%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LLC & Tax-Exempt Resale Blueprint + Outreach Script -->
+                <div class="bg-lsh-card border border-gray-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-5">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-2xl bg-lsh-crimson/20 border border-lsh-crimson/40 text-lsh-crimson flex items-center justify-center">
+                                    <i class="fa-solid fa-file-shield text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-extrabold text-white">Legal Setup &amp; Wholesale Script</h3>
+                                    <p class="text-xs text-gray-400">Buy tax-exempt from major liquidators</p>
+                                </div>
+                            </div>
+                            <button onclick="downloadChecklist()" class="px-3.5 py-2 rounded-xl bg-lsh-elevated hover:bg-lsh-gold hover:text-black text-lsh-gold border border-lsh-gold/30 text-xs font-bold transition">
+                                <i class="fa-solid fa-download mr-1"></i> Checklist
+                            </button>
+                        </div>
+
+                        <ul class="space-y-2.5 text-xs text-gray-200 mb-6">
+                            <li class="flex items-start gap-2.5 bg-black/50 border border-gray-800 rounded-xl p-3">
+                                <span class="w-5 h-5 rounded-full bg-lsh-gold text-black font-black text-[10px] flex items-center justify-center flex-shrink-0 mt-0.5">1</span>
+                                <span><strong>Form Your LLC:</strong> Register with your Secretary of State so wholesale liquidators recognize you as a commercial buyer.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5 bg-black/50 border border-gray-800 rounded-xl p-3">
+                                <span class="w-5 h-5 rounded-full bg-lsh-gold text-black font-black text-[10px] flex items-center justify-center flex-shrink-0 mt-0.5">2</span>
+                                <span><strong>Get Your Free Federal EIN:</strong> Apply directly on IRS.gov in 5 minutes (never pay a third-party site).</span>
+                            </li>
+                            <li class="flex items-start gap-2.5 bg-black/50 border border-gray-800 rounded-xl p-3">
+                                <span class="w-5 h-5 rounded-full bg-lsh-gold text-black font-black text-[10px] flex items-center justify-center flex-shrink-0 mt-0.5">3</span>
+                                <span><strong>State Sales Tax Permit / Resale Certificate:</strong> Eliminates paying sales tax at checkout on inventory you intend to resell.</span>
+                            </li>
+                        </ul>
+
+                        <div class="bg-black border border-gray-800 rounded-2xl p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-lsh-gold">Wholesale Warehouse Outreach Email</span>
+                                <button onclick="copyOutreachTemplate()" class="text-xs font-bold text-gray-300 hover:text-lsh-gold">
+                                    <i class="fa-regular fa-copy mr-1"></i> Copy Script
+                                </button>
+                            </div>
+                            <p id="outreach-script-text" class="text-xs text-gray-400 leading-relaxed font-mono">
+                                Subject: New Wholesale Pallet Buyer Account Setup — [Your LLC Name]&#10;Hello Wholesale Team, I am a registered reseller looking to establish a buyer account for recurring retail return/overstock pallets. I have my LLC, EIN, and State Resale Certificate ready to send over. Could you share your current warehouse pickup hours and available lot list? Thank you!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- TAB 4: OWNER / ADMIN CONTROL PANEL & GOOGLE SHEETS CRM          -->
+        <!-- =============================================================== -->
+        <section id="portal-tab-admin" class="portal-tab-panel hidden space-y-8">
+            <!-- Section A: Deliverable Links & YouTube Course Vault Manager -->
+            <div class="bg-lsh-card border border-lsh-gold/30 rounded-3xl p-6 sm:p-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-6 border-b border-gray-800">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-widest text-lsh-gold">Cloud Firestore Synced</span>
+                        <h3 class="text-xl font-black text-white">Deliverable Links, Workbook PDF &amp; YouTube Videos</h3>
+                        <p class="text-xs text-gray-400 mt-1">All links saved here immediately update for every logged-in student across all devices.</p>
+                    </div>
+                    <button onclick="saveDeliverableLinksConfig()" class="gold-btn-gradient px-6 py-3 rounded-2xl text-xs sm:text-sm font-extrabold shadow-lg transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <span>Save All Links to Firebase</span>
+                    </button>
+                </div>
+
+                <!-- 4 Tier External Deliverable URLs -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-xl p-3.5">
+                        <label class="block text-[11px] font-bold text-lsh-gold uppercase mb-1">41-State Pallet Vendor Directory URL ($20+)</label>
+                        <input type="url" id="deliverable-vendorSheet1Url" class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-xl p-3.5">
+                        <label class="block text-[11px] font-bold text-lsh-gold uppercase mb-1">Liquidation Merchandiser Directory URL ($197+)</label>
+                        <input type="url" id="deliverable-vendorSheet2Url" class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-xl p-3.5">
+                        <label class="block text-[11px] font-bold text-lsh-gold uppercase mb-1">Private Facebook Community URL ($197+)</label>
+                        <input type="url" id="deliverable-facebookGroupUrl" class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-xl p-3.5">
+                        <label class="block text-[11px] font-bold text-lsh-gold uppercase mb-1">Google Calendar 60-Min Consultation URL ($397)</label>
+                        <input type="url" id="deliverable-calendarBookingUrl" class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                </div>
+
+                <!-- 1. Core Standalone Training Videos (3 Slots) -->
+                <div class="pt-4 border-t border-gray-800/80 mb-6">
+                    <h4 class="text-xs font-extrabold text-lsh-gold uppercase tracking-wider mb-3 flex items-center gap-2">
+                        <i class="fa-brands fa-youtube text-lsh-crimson text-sm"></i>
+                        <span>1. Core Standalone Training Videos ($497 Tier — 3 Slots)</span>
+                    </h4>
+                    <div id="admin-core-youtube-inputs" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+                </div>
+
+                <!-- 2. The Gateway Hustle From Home (Workbook PDF + 16 Pre-Seeded Slots) -->
+                <div class="pt-4 border-t border-gray-800/80">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <h4 class="text-xs font-extrabold text-lsh-gold uppercase tracking-wider flex items-center gap-2">
+                            <i class="fa-solid fa-book-open text-lsh-gold text-sm"></i>
+                            <span>2. The Gateway Hustle From Home (Workbook PDF + 16 Pre-Seeded Lessons)</span>
+                        </h4>
+                        <button type="button" onclick="addBonusGatewayLesson()" class="px-3 py-1.5 rounded-xl bg-lsh-gold/15 hover:bg-lsh-gold hover:text-black text-lsh-gold border border-lsh-gold/40 text-xs font-extrabold transition flex items-center gap-1.5 self-start sm:self-auto">
+                            <i class="fa-solid fa-plus"></i>
+                            <span>+ Add Bonus Lesson</span>
+                        </button>
+                    </div>
+                    <div class="bg-[#0D0E12] border border-lsh-gold/30 rounded-xl p-3.5 mb-4">
+                        <label class="block text-[11px] font-bold text-lsh-gold uppercase mb-1">
+                            <i class="fa-solid fa-file-pdf mr-1"></i> Gateway Hustle Course Workbook PDF URL
+                        </label>
+                        <input type="url" id="deliverable-gatewayWorkbookUrl" placeholder="https://drive.google.com/file/d/.../view or direct PDF link"
+                            class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <div id="admin-gateway-youtube-inputs" class="space-y-4"></div>
+                </div>
+            </div>
+
+            <!-- Section B: Stripe Payment Links & 4 Dedicated Redirect URLs -->
+            <div class="bg-lsh-card border border-gray-800 rounded-3xl p-6 sm:p-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-6 border-b border-gray-800">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-widest text-lsh-gold">Stripe Checkout Configuration</span>
+                        <h3 class="text-xl font-black text-white">Stripe Payment Links &amp; Post-Payment Redirect URLs</h3>
+                        <p class="text-xs text-gray-400 mt-1">Copy the redirect URLs below and paste them into each Stripe Payment Link's "After payment → Redirect customers to your website" setting.</p>
+                    </div>
+                    <button onclick="saveStripeLinksConfig()" class="px-5 py-2.5 rounded-xl bg-lsh-elevated hover:bg-lsh-gold hover:text-black text-lsh-gold border border-lsh-gold/40 text-xs font-extrabold transition">
+                        Save Stripe URLs
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-2xl p-4 space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-extrabold text-white">$20 Starter Directory Link</span>
+                            <button onclick="copyTierRedirectUrl('vendor_list')" class="text-[11px] font-bold text-lsh-gold hover:underline">
+                                <i class="fa-regular fa-copy mr-1"></i>Copy $20 Redirect URL
+                            </button>
+                        </div>
+                        <input type="url" id="stripe-link-vendor_list" class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-2xl p-4 space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-extrabold text-white">$197 Reseller Community Link</span>
+                            <button onclick="copyTierRedirectUrl('community')" class="text-[11px] font-bold text-lsh-gold hover:underline">
+                                <i class="fa-regular fa-copy mr-1"></i>Copy $197 Redirect URL
+                            </button>
+                        </div>
+                        <input type="url" id="stripe-link-community" class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-2xl p-4 space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-extrabold text-white">$497 Full Course Bundle Link</span>
+                            <button onclick="copyTierRedirectUrl('full_course')" class="text-[11px] font-bold text-lsh-gold hover:underline">
+                                <i class="fa-regular fa-copy mr-1"></i>Copy $497 Redirect URL
+                            </button>
+                        </div>
+                        <input type="url" id="stripe-link-full_course" class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-2xl p-4 space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-extrabold text-white">$397 1-on-1 Consultation Link</span>
+                            <button onclick="copyTierRedirectUrl('consultation')" class="text-[11px] font-bold text-lsh-gold hover:underline">
+                                <i class="fa-regular fa-copy mr-1"></i>Copy $397 Redirect URL
+                            </button>
+                        </div>
+                        <input type="url" id="stripe-link-consultation" class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section C: Google Sheets Marketing & Access CRM Log -->
+            <div class="bg-lsh-card border border-gray-800 rounded-3xl p-6 sm:p-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 mb-6 border-b border-gray-800">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-400">Customer Access &amp; Marketing List</span>
+                        <h3 class="text-xl font-black text-white">Google Sheets Student Roster &amp; Webhook Sync</h3>
+                        <p class="text-xs text-gray-400 mt-1">Every customer who pays via Stripe and creates an account is logged here automatically.</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="exportToGoogleSheetsCSV()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-file-csv"></i>
+                            <span>Export Google Sheets CSV</span>
+                        </button>
+                        <button onclick="copyMarketingEmails()" class="px-4 py-2.5 rounded-xl bg-lsh-elevated hover:bg-lsh-gold hover:text-black text-gray-200 border border-gray-700 text-xs font-extrabold transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                            <span>Copy All Emails</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Optional Live Google Apps Script Webhook URL -->
+                <div class="bg-[#0D0E12] border border-gray-800 rounded-2xl p-4 mb-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <div class="flex-1">
+                        <label class="block text-[11px] font-bold text-gray-400 uppercase mb-1">Optional Google Apps Script Web App URL (Auto-Append Rows)</label>
+                        <input type="url" id="google-sheets-webhook-input" placeholder="https://script.google.com/macros/s/.../exec"
+                            class="w-full bg-black border border-gray-700 rounded-xl px-3.5 py-2 text-xs text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <button onclick="saveWebhookUrl()" class="px-4 py-2.5 rounded-xl bg-lsh-gold text-black text-xs font-extrabold sm:mt-5">
+                        Save Webhook
+                    </button>
+                </div>
+
+                <!-- CRM Members Table -->
+                <div class="overflow-x-auto border border-gray-800 rounded-2xl">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-black text-[11px] font-extrabold uppercase tracking-wider text-gray-400 border-b border-gray-800">
+                                <th class="py-3 px-4">Full Name</th>
+                                <th class="py-3 px-4">Email</th>
+                                <th class="py-3 px-4">Phone</th>
+                                <th class="py-3 px-4">Purchased Tier</th>
+                                <th class="py-3 px-4">Enrolled Date</th>
+                                <th class="py-3 px-4">Sheet Sync</th>
+                            </tr>
+                        </thead>
+                        <tbody id="crm-members-tbody" class="divide-y divide-gray-800/70 text-xs text-gray-200"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 1: STRIPE CHECKOUT & POST-PAYMENT ACCOUNT REGISTRATION          -->
+    <!-- ===================================================================== -->
+    <div id="stripe-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-lsh-card border border-lsh-gold/40 rounded-3xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl my-8">
+            <button onclick="closeStripeModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <!-- Step 1: Stripe Payment Link Redirect -->
+            <div id="stripe-step-checkout">
+                <div class="flex items-center gap-2 text-lsh-gold text-xs font-extrabold uppercase tracking-widest mb-2">
+                    <i class="fa-brands fa-stripe text-2xl"></i>
+                    <span>Secure Stripe Checkout</span>
+                </div>
+                <h3 id="checkout-tier-title" class="text-2xl font-black text-white">Reselling From Home Course &amp; Community</h3>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span id="checkout-tier-price" class="text-3xl font-black text-lsh-gold">$497</span>
+                    <span class="text-xs text-gray-400">One-time payment • Instant portal access</span>
+                </div>
+
+                <!-- Tier Switcher Pills -->
+                <div class="grid grid-cols-4 gap-1.5 bg-black p-1.5 rounded-xl border border-gray-800 my-5">
+                    <button type="button" onclick="selectCheckoutTier('vendor_list')" id="tier-pill-vendor_list" class="py-2 rounded-lg text-xs font-extrabold transition">$20</button>
+                    <button type="button" onclick="selectCheckoutTier('community')" id="tier-pill-community" class="py-2 rounded-lg text-xs font-extrabold transition">$197</button>
+                    <button type="button" onclick="selectCheckoutTier('full_course')" id="tier-pill-full_course" class="py-2 rounded-lg text-xs font-extrabold transition">$497</button>
+                    <button type="button" onclick="selectCheckoutTier('consultation')" id="tier-pill-consultation" class="py-2 rounded-lg text-xs font-extrabold transition">$397</button>
+                </div>
+
+                <ul id="checkout-tier-perks" class="space-y-2 text-xs text-gray-300 bg-black/60 border border-gray-800 rounded-2xl p-4 mb-6"></ul>
+
+                <a id="live-stripe-redirect-btn" href="https://buy.stripe.com/3cI8wHfSObkB9UC6Sg1kA05" target="_blank" rel="noopener noreferrer"
+                    class="w-full py-4 px-6 rounded-2xl gold-btn-gradient font-extrabold text-sm shadow-xl flex items-center justify-center gap-2 transition transform hover:-translate-y-0.5">
+                    <span>Proceed to Stripe Checkout</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <div class="mt-4 pt-4 border-t border-gray-800/80 text-center">
+                    <button type="button" onclick="processStripePayment()" class="text-xs font-semibold text-gray-400 hover:text-lsh-gold underline">
+                        Already completed Stripe payment? Click here to create your portal account →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Post-Payment Portal Account Registration -->
+            <div id="stripe-step-register" class="hidden">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-extrabold mb-3">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Payment Verified — Create Your Login</span>
+                </div>
+                <h3 class="text-2xl font-black text-white">Create Your Academy Account</h3>
+                <p class="text-xs text-gray-400 mt-1 mb-5">
+                    Enter your details below to unlock your <strong id="reg-tier-label" class="text-lsh-gold">Purchased Package</strong> and register your access.
+                </p>
+
+                <form onsubmit="completeAccountRegistration(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 mb-1">Full Name *</label>
+                        <input type="text" id="reg-name" required placeholder="Jordan Taylor"
+                            class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 mb-1">Email Address (Used for Login) *</label>
+                        <input type="email" id="reg-email" required placeholder="you@example.com"
+                            class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 mb-1">Mobile Phone Number *</label>
+                        <input type="tel" id="reg-phone" required placeholder="(555) 234-5678"
+                            class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 mb-1">Create Portal Password *</label>
+                        <input type="password" id="reg-password" required minlength="6" placeholder="••••••••"
+                            class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                    <button type="submit" class="w-full py-4 rounded-2xl crimson-btn-gradient font-extrabold text-sm shadow-lg transition transform hover:-translate-y-0.5">
+                        Unlock My Portal &amp; Enter Academy
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 2: MEMBER LOGIN & OWNER ADMIN ACCESS                            -->
+    <!-- ===================================================================== -->
+    <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-lsh-card border border-gray-800 rounded-3xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl">
+            <button onclick="closeAuthModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <h3 class="text-2xl font-black text-white">Member Portal Login</h3>
+            <p class="text-xs text-gray-400 mt-1 mb-6">Sign in with the email you registered after Stripe checkout.</p>
+
+            <form onsubmit="handleMemberLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-gray-300 mb-1">Email Address</label>
+                    <input type="email" id="login-email" required placeholder="you@example.com"
+                        class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-300 mb-1">Password</label>
+                    <input type="password" id="login-password" required placeholder="••••••••"
+                        class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-lsh-gold">
+                </div>
+                <button type="submit" class="w-full py-3.5 rounded-2xl gold-btn-gradient font-extrabold text-sm shadow-lg">
+                    Sign In to Academy
+                </button>
+            </form>
+
+            <div class="mt-6 pt-5 border-t border-gray-800">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-gray-500 text-center mb-3">Quick Owner / Demo Access</p>
+                <div class="grid grid-cols-2 gap-2">
+                    <button type="button" onclick="quickDemoLogin('admin')" class="py-2.5 px-3 rounded-xl bg-lsh-crimson/20 hover:bg-lsh-crimson/30 text-lsh-crimson border border-lsh-crimson/40 text-xs font-extrabold transition">
+                        <i class="fa-solid fa-crown mr-1"></i> Owner / Admin Login
+                    </button>
+                    <button type="button" onclick="quickDemoLogin('student')" class="py-2.5 px-3 rounded-xl bg-lsh-elevated hover:bg-gray-800 text-gray-200 border border-gray-700 text-xs font-bold transition">
+                        Preview $497 Student
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-900 py-8 px-4 text-center text-xs text-gray-500">
+        <p>© 2026 Legal Side Hustle Academy. All Rights Reserved. Powered by Stripe &amp; Firebase.</p>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- APPLICATION LOGIC & FIREBASE CLOUD SYNC                               -->
+    <!-- ===================================================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, setDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // =========================================================================
+        // 1. FIREBASE INITIALIZATION (Works in Preview AND on Firebase Hosting)
+        // =========================================================================
+        const FALLBACK_FIREBASE_CONFIG = {
+            apiKey: "AIzaSyCKBl2V5K-c5jJnbzoQzkqv8IK2cbLPo0E",
+            authDomain: "lsh-academy.firebaseapp.com",
+            projectId: "lsh-academy",
+            storageBucket: "lsh-academy.firebasestorage.app",
+            messagingSenderId: "600355657314",
+            appId: "1:600355657314:web:8a0f4084bf73b18752633b"
+        };
+
+        const firebaseConfig = (typeof __firebase_config !== 'undefined')
+            ? JSON.parse(__firebase_config)
+            : FALLBACK_FIREBASE_CONFIG;
+
+        const appId = (typeof __app_id !== 'undefined') ? __app_id : 'lsh-academy-prod';
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        let firebaseUser = null;
+        let currentUser = null;
+        let selectedTierKey = 'full_course';
+        let completedLessons = new Set();
+        let googleSheetsWebhookUrl = '';
+
+        // Pre-configured Deliverable URLs
+        const deliverableLinks = {
+            vendorSheet1Url: 'https://script.google.com/a/macros/wholethang.com/s/AKfycbyz0R7UwQYQb8D41p4iIy7Vwy8cUpilhFXvvCyATu-1lQa-0TL_SuUuKHKoITOu9JkU/exec',
+            vendorSheet2Url: 'https://script.google.com/a/macros/wholethang.com/s/AKfycbzFJNXwxeiK1NPwuWQw91KyuL-v3SzYmP0td_Dy6EM0KQcVRFwCcXPWpl9y2_FNmZJdfw/exec',
+            facebookGroupUrl: 'https://www.facebook.com/share/g/19syQCXqjH/',
+            calendarBookingUrl: 'https://calendar.app.google/iSmwXYSetx4GC6YQ6',
+            gatewayWorkbookUrl: ''
+        };
+
+        // Pre-configured Stripe Products & Live Payment Links
+        const STRIPE_PRODUCTS = {
+            vendor_list: {
+                key: 'vendor_list',
+                name: '41-State Liquidation Vendor List',
+                price: '$20',
+                paymentLink: 'https://buy.stripe.com/3cIfZ9ayu60h6Iq7Wk1kA02',
+                perks: [
+                    '41-State Pallet Vendor Directory (125 warehouse locations)',
+                    'Interactive Google Sheet Apps Script Dashboard',
+                    'Organized by state for local road-trip pickups'
+                ]
+            },
+            community: {
+                key: 'community',
+                name: 'Reseller Community + Vendor List',
+                price: '$197',
+                paymentLink: 'https://buy.stripe.com/cNi7sD9uqbkB1o63G41kA03',
+                perks: [
+                    '41-State Pallet Vendor Directory',
+                    'Liquidation Merchandiser Directory',
+                    'Lifetime Private Facebook Community access'
+                ]
+            },
+            full_course: {
+                key: 'full_course',
+                name: 'Reselling From Home Course & Community',
+                price: '$497',
+                paymentLink: 'https://buy.stripe.com/3cI8wHfSObkB9UC6Sg1kA05',
+                perks: [
+                    '3 Core Videos + 16-Lesson Gateway Hustle From Home Course',
+                    '28-Page Gateway Hustle Course Workbook (PDF)',
+                    'Both Vendor Directories + Private Facebook Community',
+                    'Pallet Landed-Cost ROI Calculator & LLC/Tax Blueprint'
+                ]
+            },
+            consultation: {
+                key: 'consultation',
+                name: '60-Min 1 on 1 Consultation + Vendor Lists',
+                price: '$397',
+                paymentLink: 'https://buy.stripe.com/9B600beOK1K10k27Wk1kA04',
+                perks: [
+                    'Private Google Calendar 60-Min 1-on-1 Consultation Link',
+                    '41-State Pallet Vendor Directory + Merchandiser Directory',
+                    'Lifetime Private Facebook Community access'
+                ]
+            }
+        };
+
+        const registeredMembers = [
+            {
+                name: 'Academy Owner (Admin)',
+                email: 'admin@legalsidehustle.com',
+                phone: '(555) 019-2834',
+                tier: 'full_course',
+                tierLabel: 'Owner / Admin ($497 Full Access)',
+                role: 'admin',
+                joinedAt: '2026-01-15',
+                syncedToSheet: true
+            }
+        ];
+
+        // =========================================================================
+        // 2. CURRICULUM DATA (3 CORE VIDEOS + 16 GATEWAY HUSTLE LESSONS)
+        // =========================================================================
+        const coreTrainingVideos = [
+            {
+                id: 'core-1',
+                badge: 'Video 1',
+                title: 'How We Got Started',
+                youtubeUrl: '',
+                desc: 'Our real behind-the-scenes story building a legal pallet liquidation business from scratch without massive startup capital.'
+            },
+            {
+                id: 'core-2',
+                badge: 'Video 2',
+                title: 'Pallet Liquidation 101',
+                youtubeUrl: '',
+                desc: 'How big-box retailer returns, overstock, and shelf-pulls flow through the supply chain—and how to buy direct without middleman markups.'
+            },
+            {
+                id: 'core-3',
+                badge: 'Video 3',
+                title: 'Business Funding for Pallet Liquidation',
+                youtubeUrl: '',
+                desc: 'How to structure your LLC and leverage business credit and funding lines to scale your pallet and truckload inventory.'
+            }
+        ];
+
+        const GATEWAY_MODULE_GROUPS = [
+            {
+                key: 'welcome',
+                label: 'Welcome',
+                checklist: [
+                    'Download and save your 28-Page Gateway Hustle Workbook (PDF).',
+                    'Set your 30-day startup budget and first pallet flip revenue target.',
+                    'Join the Private Facebook Reseller Community for daily manifest checks.'
+                ]
+            },
+            {
+                key: 'module-1',
+                label: 'Module 1: Getting Started (Setting Up Your Business)',
+                checklist: [
+                    'Register your LLC and obtain your free Federal EIN at IRS.gov.',
+                    'File your State Sales Tax Permit / Resale Certificate for tax-exempt buying.',
+                    'Apply the No-Money-2-Start-Up bootstrapping method to fund your first lot.'
+                ]
+            },
+            {
+                key: 'module-2',
+                label: 'Module 2: Finding & Securing Inventory',
+                checklist: [
+                    'Compare manifested B-Stock lots vs. untouched local warehouse pallets.',
+                    'Follow the FR8Auctions bidding, payment, and dock pickup protocol.',
+                    'Use the pallet break-down method to fit full loads into a pickup truck or SUV.'
+                ]
+            },
+            {
+                key: 'module-3',
+                label: 'Module 3: Organizing & Managing Inventory',
+                checklist: [
+                    'Set up a dedicated testing, cleaning, and SKU staging zone at home.',
+                    'Log your cost-of-goods per item in your inventory ledger before listing.',
+                    'Separate high-margin single-ship items from fast local bundle lots.'
+                ]
+            },
+            {
+                key: 'module-4',
+                label: 'Module 4: Listing & Selling Products',
+                checklist: [
+                    'Photograph items against a clean, well-lit backdrop showing model/UPC tags.',
+                    'Price listings at 40%–60% off retail for fast 7–14 day inventory turns.',
+                    'Cross-list across Facebook Marketplace, eBay, and local buyer groups.'
+                ]
+            },
+            {
+                key: 'module-5',
+                label: 'Module 5: Shipping & Fulfillment From Home',
+                checklist: [
+                    'Stock poly mailers, bubble wrap, and multi-depth boxes at wholesale rates.',
+                    'Compare discounted commercial carrier rates before printing shipping labels.',
+                    'Set safe public-meetup or scheduled porch-pickup rules for local buyers.'
+                ]
+            },
+            {
+                key: 'module-6',
+                label: 'Module 6: Scaling & Next Steps',
+                checklist: [
+                    'Reinvest net profits from your first 3–5 pallets into larger multi-pallet buys.',
+                    'Evaluate storage unit or commercial warehouse space once home capacity is full.',
+                    'Build repeat wholesale buyer relationships for consistent weekly cashflow.'
+                ]
+            }
+        ];
+
+        const gatewayLessons = [
+            {
+                id: 'gwh-1',
+                moduleKey: 'welcome',
+                number: '1',
+                title: '1. GWH Reseller Course Intro',
+                duration: '2:31',
+                youtubeUrl: '',
+                desc: 'Welcome to The Gateway Hustle From Home! Tour your workbook roadmap and see how each module builds your home-based reselling operation step by step.'
+            },
+            {
+                id: 'gwh-2',
+                moduleKey: 'module-1',
+                number: '2',
+                title: 'GWH Reseller Course Module 1',
+                duration: '4:04',
+                youtubeUrl: '',
+                desc: 'Forming your LLC, securing your EIN and state Resale Certificate, and setting up your home workspace legally from day one.'
+            },
+            {
+                id: 'gwh-3',
+                moduleKey: 'module-1',
+                number: '3',
+                title: 'No Money 2 Start Up',
+                duration: '8:15',
+                youtubeUrl: '',
+                desc: 'Practical zero-to-low-capital strategies to source your initial inventory, flip quick local deals, and build your pallet bankroll.'
+            },
+            {
+                id: 'gwh-4',
+                moduleKey: 'module-2',
+                number: '4',
+                title: '4. GWH Reseller Course Module 2',
+                duration: '2:53',
+                youtubeUrl: '',
+                desc: 'Overview of sourcing channels, vetting liquidation warehouses, and calculating your maximum profitable bid.'
+            },
+            {
+                id: 'gwh-5',
+                moduleKey: 'module-2',
+                number: '5',
+                title: '5. GWH Reseller Course B-Stock',
+                duration: '11:28',
+                youtubeUrl: '',
+                desc: 'Deep dive into B-Stock manifests, condition grades, auction bidding rules, and spotting high-ROI retail returns.'
+            },
+            {
+                id: 'gwh-6',
+                moduleKey: 'module-2',
+                number: '6',
+                title: '6. Road Trip to FR8Auctions',
+                duration: '0:58',
+                youtubeUrl: '',
+                desc: 'On-the-road look at traveling to a live physical liquidation warehouse auction and what to bring on pickup day.'
+            },
+            {
+                id: 'gwh-7',
+                moduleKey: 'module-2',
+                number: '7',
+                title: '7. Paying at FR8Auctions',
+                duration: '2:58',
+                youtubeUrl: '',
+                desc: 'How checkout, buyer premiums, tax-exempt resale certificates, and invoice verification work at the warehouse counter.'
+            },
+            {
+                id: 'gwh-8',
+                moduleKey: 'module-2',
+                number: '8',
+                title: '8. Pick Up at FR8Auctions',
+                duration: '6:01',
+                youtubeUrl: '',
+                desc: 'Inspecting your won pallets on the loading dock and verifying lot tags before moving inventory to your vehicle.'
+            },
+            {
+                id: 'gwh-9',
+                moduleKey: 'module-2',
+                number: '9',
+                title: '9. Breaking Down Pallets to Load',
+                duration: '22:31',
+                youtubeUrl: '',
+                desc: 'Full step-by-step walkthrough showing how to safely unstack, sort, and pack oversized pallet inventory into a personal vehicle.'
+            },
+            {
+                id: 'gwh-10',
+                moduleKey: 'module-2',
+                number: '10',
+                title: '10. Loading at FR8Auctions',
+                duration: '3:30',
+                youtubeUrl: '',
+                desc: 'Smart cargo-loading techniques to protect fragile boxes and maximize space on your drive home.'
+            },
+            {
+                id: 'gwh-11',
+                moduleKey: 'module-2',
+                number: '11',
+                title: '11. Untouched Pallets',
+                duration: '0:52',
+                youtubeUrl: '',
+                desc: 'What true factory-sealed, untouched liquidation pallets look like compared to picked-over middleman lots.'
+            },
+            {
+                id: 'gwh-12',
+                moduleKey: 'module-3',
+                number: '12',
+                title: '12. GWH Reseller Course Module 3',
+                duration: '2:35',
+                youtubeUrl: '',
+                desc: 'Smart shelving, SKU labeling, testing stations, and small-space inventory organization for garages and spare rooms.'
+            },
+            {
+                id: 'gwh-13',
+                moduleKey: 'module-4',
+                number: '13',
+                title: '13. GWH Reseller Course Module 4',
+                duration: '9:32',
+                youtubeUrl: '',
+                desc: 'High-converting photo setups, pricing formulas, and multi-channel listing workflows across Facebook Marketplace and eBay.'
+            },
+            {
+                id: 'gwh-14',
+                moduleKey: 'module-5',
+                number: '14',
+                title: '14. GWH Reseller Course Module 5',
+                duration: '5:51',
+                youtubeUrl: '',
+                desc: 'Discounted shipping labels, packaging supplies, safe local pickup protocols, and fast daily order fulfillment from home.'
+            },
+            {
+                id: 'gwh-15',
+                moduleKey: 'module-6',
+                number: '15',
+                title: '15. GWH Reseller Course Module 6',
+                duration: '3:33',
+                youtubeUrl: '',
+                desc: 'Knowing when your numbers justify scaling into storage units, commercial warehouse space, or multi-pallet truckloads.'
+            },
+            {
+                id: 'gwh-16',
+                moduleKey: 'module-6',
+                number: '16',
+                title: '16. 1st Time Whole Thang Buyers Part 2',
+                duration: '1:09',
+                youtubeUrl: '',
+                desc: 'Real buyer spotlight and next-step action tips for first-time pallet buyers scaling their reselling business.'
+            }
+        ];
+
+        let activeGatewayLessonId = 'gwh-1';
+        let openAccordionModules = new Set(['welcome', 'module-1', 'module-2', 'module-3', 'module-4', 'module-5', 'module-6']);
+
+        // =========================================================================
+        // 3. CLOUD FIRESTORE REAL-TIME SYNC
+        // =========================================================================
+        async function initFirebaseSync() {
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+            } catch (err) {
+                console.warn('Firebase Auth fallback:', err.message);
+            }
+
+            onAuthStateChanged(auth, (user) => {
+                firebaseUser = user;
+                if (!user) return;
+
+                const statusPill = document.getElementById('cloud-status-pill');
+                if (statusPill) statusPill.classList.remove('hidden');
+
+                // Listen to global deliverable links, YouTube URLs & Stripe links
+                const settingsDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'academy_settings', 'global');
+                onSnapshot(settingsDocRef, (snap) => {
+                    if (!snap.exists()) return;
+                    const data = snap.data();
+                    if (data.deliverableLinks) Object.assign(deliverableLinks, data.deliverableLinks);
+                    if (data.googleSheetsWebhookUrl !== undefined) googleSheetsWebhookUrl = data.googleSheetsWebhookUrl;
+                    if (Array.isArray(data.coreYoutubeUrls)) {
+                        data.coreYoutubeUrls.forEach((url, idx) => {
+                            if (coreTrainingVideos[idx]) coreTrainingVideos[idx].youtubeUrl = url;
+                        });
+                    }
+                    if (Array.isArray(data.gatewayLessons) && data.gatewayLessons.length > 0) {
+                        gatewayLessons.splice(0, gatewayLessons.length, ...data.gatewayLessons);
+                    } else if (Array.isArray(data.gatewayYoutubeUrls)) {
+                        data.gatewayYoutubeUrls.forEach((url, idx) => {
+                            if (gatewayLessons[idx]) gatewayLessons[idx].youtubeUrl = url;
+                        });
+                    }
+                    if (data.stripeLinks) {
+                        Object.keys(data.stripeLinks).forEach(k => {
+                            if (STRIPE_PRODUCTS[k] && data.stripeLinks[k]) {
+                                STRIPE_PRODUCTS[k].paymentLink = data.stripeLinks[k];
+                            }
+                        });
+                    }
+                    populateAdminInputs();
+                    if (currentUser) {
+                        applyTierAccessControls();
+                        renderTrainingVault();
+                    }
+                }, (err) => console.warn('Settings snapshot error:', err.message));
+
+                // Listen to registered members CRM list
+                const membersColRef = collection(db, 'artifacts', appId, 'public', 'data', 'academy_members');
+                onSnapshot(membersColRef, (snapshot) => {
+                    snapshot.forEach(docSnap => {
+                        const m = docSnap.data();
+                        if (!m || !m.email) return;
+                        const existingIdx = registeredMembers.findIndex(x => x.email.toLowerCase() === m.email.toLowerCase());
+                        if (existingIdx >= 0) {
+                            registeredMembers[existingIdx] = { ...registeredMembers[existingIdx], ...m };
+                        } else {
+                            registeredMembers.push(m);
+                        }
+                        if (currentUser && currentUser.email.toLowerCase() === m.email.toLowerCase() && Array.isArray(m.completedLessonIds)) {
+                            completedLessons = new Set(m.completedLessonIds);
+                            renderTrainingVault();
+                        }
+                    });
+                    renderCRMTable();
+                }, (err) => console.warn('Members snapshot error:', err.message));
+            });
+        }
+
+        async function saveCloudSettings() {
+            if (!db || !firebaseUser) return;
+            try {
+                const settingsDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'academy_settings', 'global');
+                await setDoc(settingsDocRef, {
+                    deliverableLinks,
+                    googleSheetsWebhookUrl,
+                    coreYoutubeUrls: coreTrainingVideos.map(v => v.youtubeUrl || ''),
+                    gatewayLessons,
+                    gatewayYoutubeUrls: gatewayLessons.map(m => m.youtubeUrl || ''),
+                    stripeLinks: {
+                        vendor_list: STRIPE_PRODUCTS.vendor_list.paymentLink,
+                        community: STRIPE_PRODUCTS.community.paymentLink,
+                        full_course: STRIPE_PRODUCTS.full_course.paymentLink,
+                        consultation: STRIPE_PRODUCTS.consultation.paymentLink
+                    },
+                    updatedAt: Date.now()
+                }, { merge: true });
+            } catch (err) {
+                console.error('Error saving cloud settings:', err);
+            }
+        }
+
+        async function saveCloudMemberProgress() {
+            if (!db || !firebaseUser || !currentUser) return;
+            try {
+                const safeDocId = currentUser.email.toLowerCase().replace(/[^a-z0-9]/g, '_');
+                const memberDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'academy_members', safeDocId);
+                await setDoc(memberDocRef, {
+                    completedLessonIds: Array.from(completedLessons),
+                    updatedAt: Date.now()
+                }, { merge: true });
+            } catch (err) {
+                console.error('Error saving member progress:', err);
+            }
+        }
+
+        async function saveCloudMember(member) {
+            if (!db || !firebaseUser) return;
+            try {
+                const safeDocId = member.email.toLowerCase().replace(/[^a-z0-9]/g, '_');
+                const memberDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'academy_members', safeDocId);
+                await setDoc(memberDocRef, member, { merge: true });
+            } catch (err) {
+                console.error('Error saving member:', err);
+            }
+        }
+
+        // =========================================================================
+        // 4. UTILITIES & TOAST NOTIFICATIONS
+        // =========================================================================
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const bgClass = type === 'error'
+                ? 'bg-red-950 border-red-500 text-red-200'
+                : 'bg-[#15171F] border-lsh-gold/60 text-white';
+            toast.className = `${bgClass} border px-4 py-3 rounded-2xl shadow-2xl text-xs font-bold flex items-center gap-2.5 pointer-events-auto transition-all duration-300`;
+            toast.innerHTML = `<i class="fa-solid ${type === 'error' ? 'fa-circle-exclamation text-red-400' : 'fa-crown text-lsh-gold'}"></i><span>${message}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                setTimeout(() => toast.remove(), 300);
+            }, 3400);
+        }
+
+        function copyTextToClipboard(text, successMsg = 'Copied to clipboard!') {
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast(successMsg);
+        }
+
+        function extractYouTubeEmbedUrl(url) {
+            if (!url) return '';
+            const trimmed = url.trim();
+            const regExp = /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/;
+            const match = trimmed.match(regExp);
+            return match && match[1] ? `https://www.youtube.com/embed/${match[1]}?rel=0` : '';
+        }
+
+        // =========================================================================
+        // 5. STRIPE CHECKOUT & ACCOUNT REGISTRATION FUNNEL
+        // =========================================================================
+        function openStripeCheckout(tierKey = 'full_course') {
+            selectCheckoutTier(tierKey);
+            document.getElementById('stripe-step-checkout').classList.remove('hidden');
+            document.getElementById('stripe-step-register').classList.add('hidden');
+            document.getElementById('stripe-modal').classList.remove('hidden');
+        }
+
+        function closeStripeModal() {
+            document.getElementById('stripe-modal').classList.add('hidden');
+        }
+
+        function selectCheckoutTier(tierKey) {
+            selectedTierKey = STRIPE_PRODUCTS[tierKey] ? tierKey : 'full_course';
+            const product = STRIPE_PRODUCTS[selectedTierKey];
+
+            document.getElementById('checkout-tier-title').textContent = product.name;
+            document.getElementById('checkout-tier-price').textContent = product.price;
+            document.getElementById('live-stripe-redirect-btn').href = product.paymentLink;
+
+            ['vendor_list', 'community', 'full_course', 'consultation'].forEach(k => {
+                const pill = document.getElementById(`tier-pill-${k}`);
+                if (!pill) return;
+                pill.className = (k === selectedTierKey)
+                    ? 'py-2 rounded-lg text-xs font-extrabold transition bg-lsh-gold text-black'
+                    : 'py-2 rounded-lg text-xs font-extrabold transition text-gray-400 hover:text-white';
+            });
+
+            const perksEl = document.getElementById('checkout-tier-perks');
+            perksEl.innerHTML = product.perks.map(p => `
+                <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                    <span>${p}</span>
+                </li>
+            `).join('');
+        }
+
+        function processStripePayment() {
+            const product = STRIPE_PRODUCTS[selectedTierKey] || STRIPE_PRODUCTS.full_course;
+            document.getElementById('reg-tier-label').textContent = `${product.name} (${product.price})`;
+            document.getElementById('stripe-step-checkout').classList.add('hidden');
+            document.getElementById('stripe-step-register').classList.remove('hidden');
+        }
+
+        async function completeAccountRegistration(e) {
+            e.preventDefault();
+            const name = document.getElementById('reg-name').value.trim();
+            const email = document.getElementById('reg-email').value.trim().toLowerCase();
+            const phone = document.getElementById('reg-phone').value.trim();
+            const password = document.getElementById('reg-password').value;
+            const product = STRIPE_PRODUCTS[selectedTierKey] || STRIPE_PRODUCTS.full_course;
+
+            const newMember = {
+                name,
+                email,
+                phone,
+                password,
+                tier: product.key,
+                tierLabel: `${product.name} (${product.price})`,
+                role: 'student',
+                joinedAt: new Date().toISOString().split('T')[0],
+                syncedToSheet: Boolean(googleSheetsWebhookUrl),
+                completedLessonIds: []
+            };
+
+            const existingIdx = registeredMembers.findIndex(m => m.email.toLowerCase() === email);
+            if (existingIdx >= 0) {
+                registeredMembers[existingIdx] = { ...registeredMembers[existingIdx], ...newMember };
+            } else {
+                registeredMembers.push(newMember);
+            }
+
+            await saveCloudMember(newMember);
+            pushMemberToGoogleSheetsWebhook(newMember);
+
+            closeStripeModal();
+            loginUserSession(newMember);
+            showToast(`Welcome ${name}! Your ${product.price} tier is now unlocked.`);
+        }
+
+        function checkStripeReturnParams() {
+            const params = new URLSearchParams(window.location.search);
+            if (params.get('stripe_success') === 'true') {
+                const returnedTier = params.get('tier');
+                const prefillEmail = params.get('email') || '';
+                const prefillName = params.get('name') || '';
+
+                if (returnedTier && STRIPE_PRODUCTS[returnedTier]) {
+                    selectedTierKey = returnedTier;
+                }
+                openStripeCheckout(selectedTierKey);
+                processStripePayment();
+                if (prefillEmail) document.getElementById('reg-email').value = prefillEmail;
+                if (prefillName) document.getElementById('reg-name').value = prefillName;
+
+                window.history.replaceState({}, document.title, window.location.pathname);
+            }
+        }
+
+        // =========================================================================
+        // 6. AUTHENTICATION & TIER-BASED ACCESS GATING
+        // =========================================================================
+        function openAuthModal() {
+            document.getElementById('auth-modal').classList.remove('hidden');
+        }
+
+        function closeAuthModal() {
+            document.getElementById('auth-modal').classList.add('hidden');
+        }
+
+        function handleMemberLogin(e) {
+            e.preventDefault();
+            const email = document.getElementById('login-email').value.trim().toLowerCase();
+            const found = registeredMembers.find(m => m.email.toLowerCase() === email);
+            if (!found) {
+                showToast('No account found with that email. Complete Stripe checkout first or use Demo Login.', 'error');
+                return;
+            }
+            closeAuthModal();
+            loginUserSession(found);
+            showToast(`Signed in as ${found.name}`);
+        }
+
+        function quickDemoLogin(mode) {
+            closeAuthModal();
+            if (mode === 'admin') {
+                loginUserSession({
+                    name: 'Academy Owner (Admin)',
+                    email: 'admin@legalsidehustle.com',
+                    phone: '(555) 019-2834',
+                    tier: 'full_course',
+                    tierLabel: 'Owner / Admin ($497 Full Access)',
+                    role: 'admin'
+                });
+                switchPortalTab('admin');
+                showToast('Logged in as Academy Owner / Admin');
+            } else {
+                loginUserSession({
+                    name: 'Demo $497 Student',
+                    email: 'student@legalsidehustle.com',
+                    phone: '(555) 987-6543',
+                    tier: 'full_course',
+                    tierLabel: 'Reselling From Home Course & Community ($497)',
+                    role: 'student'
+                });
+                switchPortalTab('courses');
+                showToast('Previewing $497 Full Course Member View');
+            }
+        }
+
+        function loginUserSession(user) {
+            currentUser = user;
+            if (Array.isArray(user.completedLessonIds)) {
+                completedLessons = new Set(user.completedLessonIds);
+            }
+            document.getElementById('landing-view').classList.add('hidden');
+            document.getElementById('portal-view').classList.remove('hidden');
+            document.getElementById('nav-public-actions').classList.add('hidden');
+            document.getElementById('nav-member-actions').classList.remove('hidden');
+
+            document.getElementById('member-display-name').textContent = user.name;
+            document.getElementById('member-tier-badge').textContent = user.tierLabel || 'Member';
+            document.getElementById('portal-welcome-name').textContent = user.name.split(' ')[0];
+            document.getElementById('portal-plan-pill').textContent = user.tierLabel || 'Member';
+
+            const adminTabBtn = document.getElementById('tab-btn-admin');
+            if (user.role === 'admin') {
+                adminTabBtn.classList.remove('hidden');
+            } else {
+                adminTabBtn.classList.add('hidden');
+            }
+
+            applyTierAccessControls();
+            renderTrainingVault();
+            renderCRMTable();
+            populateAdminInputs();
+        }
+
+        function logoutUser() {
+            currentUser = null;
+            document.getElementById('portal-view').classList.add('hidden');
+            document.getElementById('landing-view').classList.remove('hidden');
+            document.getElementById('nav-member-actions').classList.add('hidden');
+            document.getElementById('nav-public-actions').classList.remove('hidden');
+            showToast('Signed out of Academy Portal');
+        }
+
+        function navigateHome() {
+            if (currentUser) {
+                switchPortalTab('deliverables');
+            } else {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function switchPortalTab(tabName) {
+            document.querySelectorAll('.portal-tab-panel').forEach(p => p.classList.add('hidden'));
+            const target = document.getElementById(`portal-tab-${tabName}`);
+            if (target) target.classList.remove('hidden');
+
+            document.querySelectorAll('.portal-tab-btn').forEach(btn => {
+                if (btn.id === 'tab-btn-admin') return;
+                btn.className = 'portal-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition bg-lsh-card text-gray-300 hover:text-white border border-gray-800';
+            });
+            const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+            if (activeBtn && tabName !== 'admin') {
+                activeBtn.className = 'portal-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition bg-lsh-gold text-black';
+            }
+        }
+
+        function applyTierAccessControls() {
+            if (!currentUser) return;
+            const isAdmin = currentUser.role === 'admin';
+            const tier = currentUser.tier || 'vendor_list';
+
+            const hasVendor2AndFb = isAdmin || ['community', 'consultation', 'full_course'].includes(tier);
+            const hasCalendar = isAdmin || tier === 'consultation';
+            const hasFullCourse = isAdmin || tier === 'full_course';
+
+            // Deliverable 2: Liquidation Merchandiser Directory
+            setDeliverableLockState(
+                'badge-deliv-vendor2',
+                'action-deliv-vendor2',
+                hasVendor2AndFb,
+                'Open Merchandiser Directory',
+                () => openExternalDeliverable('vendorSheet2Url'),
+                'Unlock with $197+ Tier',
+                () => openStripeCheckout('community')
+            );
+
+            // Deliverable 3: Private Facebook Community
+            setDeliverableLockState(
+                'badge-deliv-facebook',
+                'action-deliv-facebook',
+                hasVendor2AndFb,
+                'Enter Private Facebook Community',
+                () => openExternalDeliverable('facebookGroupUrl'),
+                'Unlock with $197+ Tier',
+                () => openStripeCheckout('community')
+            );
+
+            // Deliverable 4: Google Calendar Consultation
+            setDeliverableLockState(
+                'badge-deliv-calendar',
+                'action-deliv-calendar',
+                hasCalendar,
+                'Schedule 60-Min Consultation Call',
+                () => openExternalDeliverable('calendarBookingUrl'),
+                'Unlock $397 1-on-1 Consultation',
+                () => openStripeCheckout('consultation')
+            );
+
+            // $497 Full Course & Tools Tab Gating
+            document.getElementById('courses-locked-banner').classList.toggle('hidden', hasFullCourse);
+            document.getElementById('courses-unlocked-content').classList.toggle('hidden', !hasFullCourse);
+            document.getElementById('tools-locked-banner').classList.toggle('hidden', hasFullCourse);
+            document.getElementById('tools-unlocked-content').classList.toggle('hidden', !hasFullCourse);
+            document.getElementById('portal-progress-box').classList.toggle('hidden', !hasFullCourse);
+        }
+
+        function setDeliverableLockState(badgeId, actionId, isUnlocked, unlockLabel, unlockFn, lockLabel, lockFn) {
+            const badgeEl = document.getElementById(badgeId);
+            const actionEl = document.getElementById(actionId);
+            if (!badgeEl || !actionEl) return;
+
+            actionEl.innerHTML = '';
+            const btn = document.createElement('button');
+
+            if (isUnlocked) {
+                badgeEl.className = 'px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[11px] font-extrabold uppercase';
+                badgeEl.innerHTML = '<i class="fa-solid fa-unlock mr-1"></i> Unlocked';
+                btn.className = 'w-full py-3.5 px-4 rounded-2xl gold-btn-gradient font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition';
+                btn.innerHTML = `<span>${unlockLabel}</span><i class="fa-solid fa-arrow-up-right-from-square"></i>`;
+                btn.onclick = unlockFn;
+            } else {
+                badgeEl.className = 'px-3 py-1 rounded-full bg-gray-800 text-gray-400 border border-gray-700 text-[11px] font-extrabold uppercase';
+                badgeEl.innerHTML = '<i class="fa-solid fa-lock mr-1"></i> Locked Tier';
+                btn.className = 'w-full py-3.5 px-4 rounded-2xl bg-lsh-elevated hover:bg-lsh-crimson text-gray-200 hover:text-white border border-gray-700 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition';
+                btn.innerHTML = `<i class="fa-solid fa-lock text-lsh-gold"></i><span>${lockLabel}</span>`;
+                btn.onclick = lockFn;
+            }
+            actionEl.appendChild(btn);
+        }
+
+        function openExternalDeliverable(key) {
+            const url = deliverableLinks[key];
+            if (url && url.startsWith('http')) {
+                window.open(url, '_blank', 'noopener,noreferrer');
+            } else {
+                showToast('Link not configured yet — Owner can set it in the Admin tab.', 'error');
+            }
+        }
+
+        // =========================================================================
+        // 7. TRAINING CURRICULUM (CORE VIDEOS + GATEWAY HUSTLE CLASSROOM)
+        // =========================================================================
+        function buildCoreVideoCardHTML(item) {
+            const embedUrl = extractYouTubeEmbedUrl(item.youtubeUrl);
+            const isDone = completedLessons.has(item.id);
+            const mediaHTML = embedUrl
+                ? `<iframe class="w-full h-full" src="${embedUrl}" title="${item.title}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+                : `<div class="w-full h-full bg-gradient-to-tr from-lsh-crimson/20 via-black to-lsh-gold/15 flex flex-col items-center justify-center p-5 text-center">
+                        <div class="w-12 h-12 rounded-full bg-lsh-gold/15 border border-lsh-gold/40 text-lsh-gold flex items-center justify-center mb-2.5">
+                            <i class="fa-brands fa-youtube text-xl"></i>
+                        </div>
+                        <span class="text-[11px] font-bold text-gray-300">Video Ready for YouTube Link</span>
+                        <span class="text-[10px] text-gray-500 mt-0.5">Add unlisted URL in Admin tab</span>
+                   </div>`;
+
+            return `
+                <div class="bg-lsh-card border ${isDone ? 'border-emerald-500/40' : 'border-gray-800 hover:border-lsh-gold/40'} rounded-2xl overflow-hidden flex flex-col justify-between transition">
+                    <div>
+                        <div class="aspect-video bg-black border-b border-gray-800 relative">
+                            ${mediaHTML}
+                        </div>
+                        <div class="p-5">
+                            <div class="flex items-center justify-between gap-2 mb-1.5">
+                                <span class="text-[10px] font-extrabold uppercase tracking-widest text-lsh-gold">${item.badge}</span>
+                                ${isDone ? '<span class="text-[10px] font-bold text-emerald-400"><i class="fa-solid fa-circle-check mr-1"></i>Completed</span>' : ''}
+                            </div>
+                            <h3 class="text-base font-extrabold text-white leading-snug">${item.title}</h3>
+                            <p class="text-xs text-gray-400 mt-2 leading-relaxed">${item.desc}</p>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-2">
+                        <button onclick="toggleVideoItemComplete('${item.id}')"
+                            class="w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-center gap-2 ${
+                                isDone
+                                    ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/40 hover:bg-emerald-500/25'
+                                    : 'bg-lsh-elevated hover:bg-lsh-gold hover:text-black text-lsh-gold border-lsh-gold/30'
+                            }">
+                            <i class="fa-${isDone ? 'solid' : 'regular'} fa-circle-check"></i>
+                            <span>${isDone ? 'Completed' : 'Mark Complete'}</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderTrainingVault() {
+            const coreGrid = document.getElementById('core-videos-grid');
+            if (coreGrid) {
+                coreGrid.innerHTML = coreTrainingVideos.map(buildCoreVideoCardHTML).join('');
+            }
+            renderGatewayClassroom();
+            updateProgressUI();
+        }
+
+        function renderGatewayClassroom() {
+            const activeLesson = gatewayLessons.find(l => l.id === activeGatewayLessonId) || gatewayLessons[0];
+            if (!activeLesson) return;
+            activeGatewayLessonId = activeLesson.id;
+
+            const modGroup = GATEWAY_MODULE_GROUPS.find(g => g.key === activeLesson.moduleKey) || GATEWAY_MODULE_GROUPS[0];
+            const embedUrl = extractYouTubeEmbedUrl(activeLesson.youtubeUrl);
+            const isDone = completedLessons.has(activeLesson.id);
+
+            const frameEl = document.getElementById('gwh-active-video-frame');
+            if (frameEl) {
+                frameEl.innerHTML = embedUrl
+                    ? `<iframe class="w-full h-full" src="${embedUrl}" title="${activeLesson.title}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+                    : `<div class="w-full h-full bg-gradient-to-tr from-lsh-crimson/20 via-black to-lsh-gold/15 flex flex-col items-center justify-center p-6 text-center">
+                            <div class="w-14 h-14 rounded-full bg-lsh-gold/15 border border-lsh-gold/40 text-lsh-gold flex items-center justify-center mb-3">
+                                <i class="fa-brands fa-youtube text-2xl"></i>
+                            </div>
+                            <div class="text-sm font-extrabold text-white">${activeLesson.title}</div>
+                            <div class="text-xs text-gray-400 mt-1">Paste unlisted YouTube URL in Admin tab to stream here</div>
+                       </div>`;
+            }
+
+            const modPill = document.getElementById('gwh-active-module-pill');
+            const durEl = document.getElementById('gwh-active-duration');
+            const titleEl = document.getElementById('gwh-active-title');
+            const descEl = document.getElementById('gwh-active-desc');
+            const completeBtn = document.getElementById('gwh-active-complete-btn');
+            const checklistTag = document.getElementById('gwh-checklist-module-tag');
+            const checklistEl = document.getElementById('gwh-active-checklist');
+
+            if (modPill) modPill.textContent = modGroup.label;
+            if (durEl) durEl.innerHTML = `<i class="fa-regular fa-clock mr-1"></i>${activeLesson.duration || 'Video'}`;
+            if (titleEl) titleEl.textContent = activeLesson.title;
+            if (descEl) descEl.textContent = activeLesson.desc || 'Follow along in your 28-page Gateway Hustle Workbook.';
+            if (checklistTag) checklistTag.textContent = modGroup.label;
+
+            if (completeBtn) {
+                completeBtn.className = isDone
+                    ? 'px-3.5 py-1.5 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+                    : 'px-3.5 py-1.5 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 bg-lsh-elevated hover:bg-lsh-gold hover:text-black text-lsh-gold border-lsh-gold/30';
+                completeBtn.innerHTML = `<i class="fa-${isDone ? 'solid' : 'regular'} fa-circle-check"></i><span>${isDone ? 'Completed' : 'Mark Lesson Complete'}</span>`;
+            }
+
+            if (checklistEl) {
+                checklistEl.innerHTML = modGroup.checklist.map(step => `
+                    <li class="flex items-start gap-2.5 bg-lsh-card/80 border border-gray-800/80 rounded-xl px-3 py-2">
+                        <i class="fa-solid fa-check text-lsh-gold mt-0.5"></i>
+                        <span>${step}</span>
+                    </li>
+                `).join('');
+            }
+
+            const gwhCompletedCount = gatewayLessons.filter(l => completedLessons.has(l.id)).length;
+            const counterEl = document.getElementById('gwh-curriculum-counter');
+            if (counterEl) {
+                counterEl.textContent = `${gwhCompletedCount} / ${gatewayLessons.length} Done`;
+            }
+
+            const accordionEl = document.getElementById('gwh-module-accordion');
+            if (accordionEl) {
+                accordionEl.innerHTML = GATEWAY_MODULE_GROUPS.map(group => {
+                    const groupLessons = gatewayLessons.filter(l => l.moduleKey === group.key);
+                    if (groupLessons.length === 0) return '';
+                    const isOpen = openAccordionModules.has(group.key);
+                    const doneInGroup = groupLessons.filter(l => completedLessons.has(l.id)).length;
+
+                    return `
+                        <div class="border border-gray-800 rounded-xl overflow-hidden bg-lsh-card/70">
+                            <button type="button" onclick="toggleAccordionModule('${group.key}')"
+                                class="w-full px-3.5 py-3 bg-lsh-elevated/90 hover:bg-lsh-elevated flex items-center justify-between gap-2 text-left transition">
+                                <div class="min-w-0">
+                                    <div class="text-xs font-extrabold text-white truncate">${group.label}</div>
+                                    <div class="text-[10px] text-gray-400 mt-0.5">${doneInGroup}/${groupLessons.length} lessons completed</div>
+                                </div>
+                                <i class="fa-solid fa-chevron-${isOpen ? 'up' : 'down'} text-xs text-lsh-gold flex-shrink-0"></i>
+                            </button>
+                            <div class="${isOpen ? 'divide-y divide-gray-800/70' : 'hidden'}">
+                                ${groupLessons.map(lesson => {
+                                    const active = lesson.id === activeGatewayLessonId;
+                                    const checked = completedLessons.has(lesson.id);
+                                    return `
+                                        <div class="flex items-center gap-2.5 px-3.5 py-2.5 transition ${active ? 'bg-lsh-gold/15 border-l-2 border-lsh-gold' : 'hover:bg-black/40'}">
+                                            <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleVideoItemComplete('${lesson.id}')"
+                                                class="w-4 h-4 rounded accent-[#F4C44E] cursor-pointer flex-shrink-0" title="Mark lesson complete">
+                                            <button type="button" onclick="selectGatewayLesson('${lesson.id}')" class="flex-1 text-left min-w-0">
+                                                <div class="text-xs font-bold ${active ? 'text-lsh-gold' : 'text-gray-200'} truncate">${lesson.title}</div>
+                                            </button>
+                                            <span class="px-2 py-0.5 rounded bg-black/70 border border-gray-800 text-[10px] font-semibold text-gray-400 flex-shrink-0">
+                                                ${lesson.duration || 'Video'}
+                                            </span>
+                                        </div>
+                                    `;
+                                }).join('')}
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+        }
+
+        function selectGatewayLesson(lessonId) {
+            activeGatewayLessonId = lessonId;
+            const lesson = gatewayLessons.find(l => l.id === lessonId);
+            if (lesson) openAccordionModules.add(lesson.moduleKey);
+            renderGatewayClassroom();
+        }
+
+        function toggleAccordionModule(moduleKey) {
+            if (openAccordionModules.has(moduleKey)) {
+                openAccordionModules.delete(moduleKey);
+            } else {
+                openAccordionModules.add(moduleKey);
+            }
+            renderGatewayClassroom();
+        }
+
+        function toggleActiveGatewayLessonComplete() {
+            toggleVideoItemComplete(activeGatewayLessonId);
+        }
+
+        async function toggleVideoItemComplete(videoId) {
+            if (completedLessons.has(videoId)) {
+                completedLessons.delete(videoId);
+            } else {
+                completedLessons.add(videoId);
+                showToast('Lesson marked complete!');
+            }
+            renderTrainingVault();
+            await saveCloudMemberProgress();
+        }
+
+        function updateProgressUI() {
+            const totalVideos = coreTrainingVideos.length + gatewayLessons.length;
+            const pct = totalVideos > 0 ? Math.round((completedLessons.size / totalVideos) * 100) : 0;
+            const pctEl = document.getElementById('progress-percent');
+            const barEl = document.getElementById('progress-bar-fill');
+            if (pctEl) pctEl.textContent = pct;
+            if (barEl) barEl.style.width = `${pct}%`;
+        }
+
+        function openGatewayWorkbook() {
+            const url = deliverableLinks.gatewayWorkbookUrl;
+            if (url && url.startsWith('http')) {
+                window.open(url, '_blank', 'noopener,noreferrer');
+            } else {
+                showToast('Workbook PDF URL not set yet — paste your PDF link in the Admin tab.');
+            }
+        }
+
+        // =========================================================================
+        // 8. PROFIT CALCULATOR & CHECKLIST DOWNLOAD
+        // =========================================================================
+        function calculatePalletROI() {
+            const bid = parseFloat(document.getElementById('calc-bid')?.value) || 0;
+            const prem = parseFloat(document.getElementById('calc-premium')?.value) || 0;
+            const freight = parseFloat(document.getElementById('calc-freight')?.value) || 0;
+            const msrp = parseFloat(document.getElementById('calc-msrp')?.value) || 0;
+            const recovery = parseFloat(document.getElementById('calc-recovery')?.value) || 0;
+
+            const landed = bid + (bid * (prem / 100)) + freight;
+            const grossSales = msrp * (recovery / 100);
+            const netProfit = grossSales - landed;
+            const roi = landed > 0 ? Math.round((netProfit / landed) * 100) : 0;
+
+            document.getElementById('res-landed-cost').textContent = `$${landed.toFixed(2)}`;
+            document.getElementById('res-net-profit').textContent = `$${netProfit.toFixed(2)}`;
+            document.getElementById('res-roi-pct').textContent = `${roi}%`;
+        }
+
+        function copyOutreachTemplate() {
+            const txt = document.getElementById('outreach-script-text').innerText;
+            copyTextToClipboard(txt, 'Wholesale outreach email copied!');
+        }
+
+        function downloadChecklist() {
+            const content = `LEGAL SIDE HUSTLE ACADEMY — PALLET LIQUIDATION LAUNCH CHECKLIST\n\n` +
+                `1. Register LLC with Secretary of State\n` +
+                `2. Apply for free Federal EIN at IRS.gov\n` +
+                `3. Obtain State Sales Tax Permit / Resale Certificate\n` +
+                `4. Open dedicated Business Checking Account\n` +
+                `5. Submit Resale Certificate to wholesale liquidation warehouses\n`;
+            const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'LSH_Pallet_Liquidation_Checklist.txt';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('Checklist downloaded!');
+        }
+
+        // =========================================================================
+        // 9. ADMIN CONFIGURATION & GOOGLE SHEETS CRM EXPORT
+        // =========================================================================
+        function populateAdminInputs() {
+            const setVal = (id, val) => {
+                const el = document.getElementById(id);
+                if (el) el.value = val || '';
+            };
+
+            setVal('deliverable-vendorSheet1Url', deliverableLinks.vendorSheet1Url);
+            setVal('deliverable-vendorSheet2Url', deliverableLinks.vendorSheet2Url);
+            setVal('deliverable-facebookGroupUrl', deliverableLinks.facebookGroupUrl);
+            setVal('deliverable-calendarBookingUrl', deliverableLinks.calendarBookingUrl);
+            setVal('deliverable-gatewayWorkbookUrl', deliverableLinks.gatewayWorkbookUrl);
+            setVal('google-sheets-webhook-input', googleSheetsWebhookUrl);
+
+            setVal('stripe-link-vendor_list', STRIPE_PRODUCTS.vendor_list.paymentLink);
+            setVal('stripe-link-community', STRIPE_PRODUCTS.community.paymentLink);
+            setVal('stripe-link-full_course', STRIPE_PRODUCTS.full_course.paymentLink);
+            setVal('stripe-link-consultation', STRIPE_PRODUCTS.consultation.paymentLink);
+
+            const coreContainer = document.getElementById('admin-core-youtube-inputs');
+            if (coreContainer) {
+                coreContainer.innerHTML = coreTrainingVideos.map((vid, idx) => `
+                    <div class="bg-[#0D0E12] border border-gray-800 rounded-xl p-3.5">
+                        <label class="block text-[11px] font-bold text-gray-300 mb-1">${vid.badge}: ${vid.title}</label>
+                        <input type="url" id="core-yt-url-${idx}" value="${vid.youtubeUrl || ''}" placeholder="https://youtu.be/your-unlisted-video-id"
+                            class="w-full bg-black border border-gray-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-lsh-gold">
+                    </div>
+                `).join('');
+            }
+
+            const gatewayContainer = document.getElementById('admin-gateway-youtube-inputs');
+            if (gatewayContainer) {
+                gatewayContainer.innerHTML = GATEWAY_MODULE_GROUPS.map(group => {
+                    const groupLessons = gatewayLessons
+                        .map((lesson, globalIdx) => ({ lesson, globalIdx }))
+                        .filter(entry => entry.lesson.moduleKey === group.key);
+                    if (groupLessons.length === 0) return '';
+
+                    return `
+                        <div class="bg-[#0B0C10] border border-gray-800 rounded-2xl p-4">
+                            <div class="text-xs font-extrabold text-lsh-gold mb-3 flex items-center justify-between">
+                                <span>${group.label}</span>
+                                <span class="text-[10px] text-gray-400 font-semibold">${groupLessons.length} lesson(s)</span>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                ${groupLessons.map(({ lesson, globalIdx }) => `
+                                    <div class="bg-[#12141B] border border-gray-800 rounded-xl p-3">
+                                        <div class="flex items-center justify-between gap-2 mb-1.5">
+                                            <input type="text" id="gateway-title-${globalIdx}" value="${lesson.title.replace(/"/g, '&quot;')}"
+                                                class="bg-transparent text-[11px] font-bold text-white w-full focus:outline-none focus:text-lsh-gold">
+                                            <span class="px-2 py-0.5 rounded bg-black border border-gray-700 text-[10px] font-bold text-lsh-gold flex-shrink-0">
+                                                ${lesson.duration || 'Video'}
+                                            </span>
+                                        </div>
+                                        <input type="url" id="gateway-yt-url-${globalIdx}" value="${lesson.youtubeUrl || ''}" placeholder="https://youtu.be/your-unlisted-video-id"
+                                            class="w-full bg-black border border-gray-700 rounded-lg px-3 py-1.5 text-xs text-white focus:outline-none focus:border-lsh-gold">
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+        }
+
+        function addBonusGatewayLesson() {
+            const nextNum = gatewayLessons.length + 1;
+            gatewayLessons.push({
+                id: 'gwh-bonus-' + Date.now(),
+                moduleKey: 'module-6',
+                number: String(nextNum),
+                title: `${nextNum}. Bonus Reseller Training Lesson`,
+                duration: '5:00',
+                youtubeUrl: '',
+                desc: 'Bonus training video added by the Academy Owner.'
+            });
+            populateAdminInputs();
+            renderTrainingVault();
+            showToast(`Added slot #${nextNum} under Module 6 — paste its YouTube URL and click Save!`);
+        }
+
+        async function saveDeliverableLinksConfig() {
+            deliverableLinks.vendorSheet1Url = document.getElementById('deliverable-vendorSheet1Url').value.trim();
+            deliverableLinks.vendorSheet2Url = document.getElementById('deliverable-vendorSheet2Url').value.trim();
+            deliverableLinks.facebookGroupUrl = document.getElementById('deliverable-facebookGroupUrl').value.trim();
+            deliverableLinks.calendarBookingUrl = document.getElementById('deliverable-calendarBookingUrl').value.trim();
+            deliverableLinks.gatewayWorkbookUrl = document.getElementById('deliverable-gatewayWorkbookUrl').value.trim();
+
+            coreTrainingVideos.forEach((vid, idx) => {
+                const ytInput = document.getElementById(`core-yt-url-${idx}`);
+                if (ytInput) vid.youtubeUrl = ytInput.value.trim();
+            });
+
+            gatewayLessons.forEach((lesson, idx) => {
+                const ytInput = document.getElementById(`gateway-yt-url-${idx}`);
+                const titleInput = document.getElementById(`gateway-title-${idx}`);
+                if (ytInput) lesson.youtubeUrl = ytInput.value.trim();
+                if (titleInput && titleInput.value.trim()) lesson.title = titleInput.value.trim();
+            });
+
+            await saveCloudSettings();
+            applyTierAccessControls();
+            renderTrainingVault();
+            showToast('Deliverable, Workbook & all 16+ YouTube links saved to Firebase!');
+        }
+
+        async function saveStripeLinksConfig() {
+            STRIPE_PRODUCTS.vendor_list.paymentLink = document.getElementById('stripe-link-vendor_list').value.trim();
+            STRIPE_PRODUCTS.community.paymentLink = document.getElementById('stripe-link-community').value.trim();
+            STRIPE_PRODUCTS.full_course.paymentLink = document.getElementById('stripe-link-full_course').value.trim();
+            STRIPE_PRODUCTS.consultation.paymentLink = document.getElementById('stripe-link-consultation').value.trim();
+            await saveCloudSettings();
+            showToast('Stripe Payment Links saved!');
+        }
+
+        function copyTierRedirectUrl(tierKey) {
+            const baseUrl = window.location.origin + window.location.pathname;
+            const redirectUrl = `${baseUrl}?stripe_success=true&tier=${tierKey}`;
+            copyTextToClipboard(redirectUrl, `Copied ${tierKey} Stripe Redirect URL!`);
+        }
+
+        async function saveWebhookUrl() {
+            googleSheetsWebhookUrl = document.getElementById('google-sheets-webhook-input').value.trim();
+            await saveCloudSettings();
+            showToast('Google Apps Script Webhook saved!');
+        }
+
+        async function pushMemberToGoogleSheetsWebhook(member) {
+            if (!googleSheetsWebhookUrl) return;
+            try {
+                await fetch(googleSheetsWebhookUrl, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(member)
+                });
+            } catch (err) {
+                console.warn('Google Sheets webhook post warning:', err);
+            }
+        }
+
+        function renderCRMTable() {
+            const tbody = document.getElementById('crm-members-tbody');
+            if (!tbody) return;
+            tbody.innerHTML = registeredMembers.map(m => `
+                <tr class="hover:bg-black/40">
+                    <td class="py-3 px-4 font-bold text-white">${m.name}</td>
+                    <td class="py-3 px-4 text-gray-300">${m.email}</td>
+                    <td class="py-3 px-4 text-gray-400">${m.phone || '—'}</td>
+                    <td class="py-3 px-4"><span class="px-2.5 py-0.5 rounded-full bg-lsh-gold/15 text-lsh-gold font-bold text-[11px]">${m.tierLabel || m.tier}</span></td>
+                    <td class="py-3 px-4 text-gray-400">${m.joinedAt || '—'}</td>
+                    <td class="py-3 px-4">
+                        <span class="px-2 py-0.5 rounded text-[10px] font-bold ${m.syncedToSheet ? 'bg-emerald-500/15 text-emerald-400' : 'bg-gray-800 text-gray-400'}">
+                            ${m.syncedToSheet ? 'Webhook Sent' : 'CSV Ready'}
+                        </span>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function exportToGoogleSheetsCSV() {
+            const headers = ['Full Name', 'Email', 'Phone', 'Purchased Tier', 'Enrolled Date'];
+            const rows = registeredMembers.map(m => [
+                `"${(m.name || '').replace(/"/g, '""')}"`,
+                `"${(m.email || '').replace(/"/g, '""')}"`,
+                `"${(m.phone || '').replace(/"/g, '""')}"`,
+                `"${(m.tierLabel || m.tier || '').replace(/"/g, '""')}"`,
+                `"${m.joinedAt || ''}"`
+            ].join(','));
+
+            const csvContent = [headers.join(','), ...rows].join('\n');
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `LSH_Academy_Members_${new Date().toISOString().split('T')[0]}.csv`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('Google Sheets CSV exported!');
+        }
+
+        function copyMarketingEmails() {
+            const emails = registeredMembers.map(m => m.email).filter(Boolean).join(', ');
+            copyTextToClipboard(emails, `Copied ${registeredMembers.length} member emails!`);
+        }
+
+        // Expose functions globally for inline HTML handlers
+        Object.assign(window, {
+            navigateHome, openAuthModal, closeAuthModal, logoutUser,
+            openStripeCheckout, closeStripeModal, selectCheckoutTier, processStripePayment, completeAccountRegistration,
+            handleMemberLogin, quickDemoLogin, switchPortalTab, openExternalDeliverable,
+            renderTrainingVault, selectGatewayLesson, toggleAccordionModule, toggleActiveGatewayLessonComplete,
+            toggleVideoItemComplete, openGatewayWorkbook, downloadChecklist, addBonusGatewayLesson,
+            calculatePalletROI, copyTextToClipboard, copyOutreachTemplate,
+            saveDeliverableLinksConfig, saveStripeLinksConfig, copyTierRedirectUrl,
+            saveWebhookUrl, exportToGoogleSheetsCSV, copyMarketingEmails
+        });
+
+        // Boot App
+        initFirebaseSync();
+        checkStripeReturnParams();
+        populateAdminInputs();
+        renderCRMTable();
+        calculatePalletROI();
+    </script>
+</body>
+</html>
